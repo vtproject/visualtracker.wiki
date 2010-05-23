@@ -1,5 +1,5 @@
 halohalo
 
- * prvni
+ * ManualAbout
  * druhy
   * ManualToC
