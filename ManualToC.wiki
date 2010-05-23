@@ -2,4 +2,4 @@ halohalo
 
  * prvni
  * druhy
-  * taky
+  * ManualToC
