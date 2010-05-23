@@ -1,4 +1,4 @@
-VisualTracker manual
+!VisualTracker manual
 table of contents
 
  * [ManualAbout About this manual]
