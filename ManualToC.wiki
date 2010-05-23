@@ -3,4 +3,4 @@ table of contents
 
  * [ManualAbout About this manual]
  * druhy
-  * ManualToC
+  * [ManualToC]
