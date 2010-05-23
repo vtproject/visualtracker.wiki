@@ -1,25 +1,26 @@
 #summary Table of user manual contents
 
- * ManualAbout
- * ManualTermDefinitions
- * ManualInstallation
- * ManualMainComponents
-  * ManualTimelineWindow
-  * ManualControlsWindow
-  * ManualModulesWindow
-  * ManualLibraryWindow
-  * ManualSaveLoadComposition
-  * ManualProgram
- * ManualExtrenalComponents
-  * ManualModuleConcept
-   * ManualConnector
-   * ManualProgram
-   * ManualGraphicalUserInterface
-  * ManudalCoreModules
-   * ManualAudioTrack
-  * ManualResources
-  * ManualHowToBuildModule
- * ManualTipsTricks
- * ManualTroubleshooting
- * ManualFaq
+ * [ManualAbout About this manual]
+ * [ManualTermDefinitions Term definitions]
+ * [ManualInstallation Installation & requirements]
+ * [ManualMainComponents Main VisualTracker components]
+  * [ManualTimelineWindow Timeline window]
+  * [ManualControlsWindow Controls window]
+  * [ManualModulesWindow Modules window]
+  * [ManualLibraryWindow Library window]
+  * [ManualSaveLoadComposition Save & Load composition]
+  * [ManualProgram Program]
+ * [ManualExtrenalComponents VisualTracker external components]
+  * [ManualModuleConcept Module concept]
+   * [ManualConnector Connector]
+   * [ManualModuleProgram Module program]
+   * [ManualGraphicalUserInterface Graphical User Interface]
+  * [ManudalCoreModules Core Modules]
+   * [ManualAudioTrack vt_audio_track]
+  * [ManualModuleResources Module resources]
+  * [ManualHowToBuildModule How to build module]
+ * [ManualResources] Links & Resources
+ * [ManualTipsTricks Tips & tricks]
+ * [ManualTroubleshooting Troubleshooting]
+ * [ManualFaq FAQ]
  
