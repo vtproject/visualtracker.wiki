@@ -19,8 +19,7 @@
    * [ManualAudioTrack vt_audio_track]
   * [ManualModuleResources Module resources]
   * [ManualHowToBuildModule How to build module]
- * [ManualResources Links & Resources]
  * [ManualTipsTricks Tips & tricks]
  * [ManualTroubleshooting Troubleshooting]
  * [ManualFaq FAQ]
- 
+ * [ManualResources Links & Resources]
