@@ -8,4 +8,4 @@ Internal links within a wiki are created using the syntax below. If you add a wi
 
 Internal links within a wiki are created using the syntax below. If you add a wiki link to a page that does not exist, the link will appear with a LittleLink? to project committers and owners. Clicking that link will take you to the page creation form where you can enter content for that page.
 
-[Odkaz#Visual_Tracker_Concept]
+[ManualUserManual#Visual_Tracker_Concept]
