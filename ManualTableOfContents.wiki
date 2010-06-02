@@ -1,7 +1,7 @@
 #summary Table of user manual contents
 
- * [ManualOverview Overview]
- * [ManualTermDefinitions Term definitions]
+ * [ManualUserManual#Visual_Tracker_Concept Overview]
+ * [ManualUserManual#Visual_Tracker_Concept Term definitions]
  * [ManualInstallation Installation & requirements]
  * [ManualMainComponents Main components]
   * [ManualTimelineWindow Timeline window]
