@@ -3,3 +3,11 @@
 Modules window is place for module abstractions.
 
 http://lh5.ggpht.com/_tDS-QHKpLKk/TBuCe4G28II/AAAAAAAAAE0/nG-x6Koj4Nk/modules.png
+
+Modules can be created in three basic ways:
+
+ * *Manually* by insertion of object from pd menu (or CTRL+1) and naming it by the name of module (for example vt_fourgang). Module abstraction has to be loaded in pd library or placed in same folder as main !VisualTracker abstraction or you have to specify path.
+
+ * *From library* by clocking appropriate bang. see ManualLibrary
+
+ * *Automatically* by loading from file. This feature will be introduced in BETA version.
