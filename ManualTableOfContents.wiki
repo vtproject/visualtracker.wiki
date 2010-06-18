@@ -8,7 +8,7 @@
   * [ManualControlsWindow Controls window]
   * [ManualModulesWindow Modules window]
   * [ManualLibraryWindow Library window]
-  * [ManualSaveLoadComposition Save & Load composition]
+  * Save & Load composition
   * [ManualProgram Program]
  * [ManualExtrenalComponents External components]
   * [ManualModuleConcept Module concept]
