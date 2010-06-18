@@ -2,4 +2,11 @@
 
 =Connector=
 
-Connector is abstraction called *visualtracker_connector1.pd* and has to be loaded into the module patch. Number 1 is the version number  
+Connector is abstraction called *visualtracker_connector1.pd* and has to be loaded into the module abstraction with variable parameter $0 (see code explanation below). 
+
+
+
+Connector is released and distributed together with VisualTracker main program and as the Connector abstraction is within module abstraction connected only by wireless sends/receives it preserves compatibility of of user module programs with future versions of VisualTracker. Number 1 is the version number which indicates compatibility of the connector.  
+
+---
+Code explanation
