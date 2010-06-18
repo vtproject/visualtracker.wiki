@@ -4,4 +4,8 @@ Controls window includes controls of !VisualTracker sequencer and displays curre
 
 http://lh6.ggpht.com/_tDS-QHKpLKk/TBuCe_ev_2I/AAAAAAAAAE4/8uE6uvKfEQs/controls.png
 
- * *PLAY toggle* starts and stops sequencer.
+ * *PLAY toggle* starts and stops sequencer. When toggled ON sequencer starts on position 1 (when SELECTION OFF) or on the position defined by upper loop slider (when SELECTION ON). When toggled OFF sequencer jumps immediately to value 0.
+ * *SELECTION toggle* switches between playing whole timeline from 1st to 2000th bar and region defined by loop sliders. When SELECTION is ON light blue canvas is displayed below time grid showing the loop region
+ * *LOOPED toggle* switched ON forces sequencer jump after last bar to first one infinitely. Dependent on SELECTION toggle.
+
+Note SELECTION and LOOPED switches are performed only only when PLAY toggle is OFF (sequencer is stopped) in real time. When PLAY is ON you can move loop sliders, but region changes right after PLAY is switched to OFF.  
