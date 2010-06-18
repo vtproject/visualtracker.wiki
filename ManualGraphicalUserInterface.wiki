@@ -11,6 +11,6 @@ This part is Graph On Parent (GOP) section of module abstraction. It defines how
  * timestretch controls (fit, bars, multiplication)
  * execution
 
-More explanation direct
+(description of values is placed directly into module abstraction as comment - check for example vt_module_template.pd )
 
-but GOP can include anything. Size of GOP can be modified, but  
+GOP can include any pd graphic. Size of GOP should not be modified, because of fixed distances of module creator feature.  
