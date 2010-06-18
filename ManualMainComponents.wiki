@@ -13,3 +13,5 @@ http://lh6.ggpht.com/_tDS-QHKpLKk/TBuD3t_EBqI/AAAAAAAAAFA/712t3nL-hss/abs.png
  * Save & Load composition (planned for BETA realease)
 
 There is also [ManualProgram Program] window with code guts inside abstraction.
+
+Abstraction contains also 12 audio outputs and 12 data outputs.
