@@ -5,4 +5,6 @@ VisualTracker is by nature of pd open source and we hope to attract more user an
 So if you are
 
 ===pd programmer who is building his own pd programs and want to use featured sequencer, timeline and other vt stuff==
-Download current version of VisualTracker    
+ - download and install current version of VisualTracker and try to turn your program to module abstraction. (See tutorial here). Then send us this abstraction to feature it in future releases of VisualTracker as core module or just spread it to other users by your webpage or somehow.
+
+===user who wants to us    
