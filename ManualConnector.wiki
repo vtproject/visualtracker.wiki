@@ -12,9 +12,11 @@ Connector provides communication with VisualTracker program and perform operatio
  * Calculate event duration according to the global Beats Per Minute (BPM)
  * etc.
 
-Check connector send and receives in ManualModuleProgram
+Check connector sends and receives in ManualModuleProgram
 
 Connector is released and distributed together with VisualTracker main program and as the Connector abstraction is within module abstraction connected only by wireless sends/receives it preserves compatibility of of user module programs with future versions of VisualTracker. Number 1 is the version number which indicates compatibility of the connector.  
 
 ----
 Code explanation:
+
+Connector abstraction inserted in module abstraction is actually "abstraction in abstraction". To make connector cooperate only with particular module connector object has to be created with variable parameter $0 which is finally replaced by random number (in VT also used as ModuleId) by pd program. This number then indicates send/receive routes (s/r). Note all s/r in module are prefixed by $0 but same s/r inside connector are prefixed by $1 in following logic: abstraction variable $1 is turned into abstraction creation parameter which is $0. Then all particular s/r matches even using only one connector abstraction.
