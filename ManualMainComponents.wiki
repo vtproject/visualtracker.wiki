@@ -2,7 +2,7 @@
 
 =Main components=
 
-VisualTracker consists of several windows which can be easily displayed by clicking appropriate bang in GOP of main VisualTracker abstraction.
+!VisualTracker consists of several windows which can be easily displayed by clicking appropriate bang in GOP of main VisualTracker abstraction.
 
 http://lh6.ggpht.com/_tDS-QHKpLKk/TBuD3t_EBqI/AAAAAAAAAFA/712t3nL-hss/abs.png
 
@@ -14,4 +14,4 @@ http://lh6.ggpht.com/_tDS-QHKpLKk/TBuD3t_EBqI/AAAAAAAAAFA/712t3nL-hss/abs.png
 
 There is also [ManualProgram Program] window with code guts inside abstraction.
 
-Abstraction contains also 12 audio outputs and 12 data outputs.
+Abstraction contains also 12 audio outputs and 12 data outputs. Note !VisualTracker does not contain any audio mixer. Audio is only routed according to the track properties from module program to !VisualTracker output.  
