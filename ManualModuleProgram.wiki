@@ -2,7 +2,33 @@
 
 =Module Program==
 
-Running of module program is actually purpose of dealing with VisualTracker. It can be any program time based program constructed within pd. It can play samples, video sequences,    
+Running of module program is actually purpose of dealing with VisualTracker. It can be any time based program constructed within pd. It can play samples, video sequences, trigger midi signals, control external devices or whatsoever...
+
+To communicate with VisualTracker, receive global values such as BPM and PLAY/STOP state, to use Timeline etc. there are some rules and specifications module program must match. 
+
+First of all in VisualTracker (respective in its Connector) there are some predefined receives which allows VisualTracker to recognise module program character and paerameters and also receives program outputs (audio and data) for further output management. Values which each program should transmit out are:
+
+===01_color===
+Color of module background and appropriate module canvas. Color is defined by preset - see vt subpatch [pd colortable]. On loadbang random preset is loaded.
+
+===02_fit==
+Time stretch switch. 0 (off): duration of module event is original \, 1 (on): duration is calculated according current BPM, number of bars and multi(plication). Graphical size of module canvas is recalculated according to the module event duration.
+
+===03_bars===
+Defines how many bars last the module event. Active only when fit switch is on. Duration of module event is stretched to [bar time] * [numebr of bars].
+
+===04_multi===
+Defines multiplication of module event. Active only when fit switch is on. Each next event starts from beginning right after another.
+
+===05_symbol===
+Name of each module instance. It appears also in module canvas. Usually typed manually or generated for example from file name. IMPORTANT: do not use spaces !
+
+===06_original_duration===
+Original duration of module event in milliseconds. Set manually or calculate for example from sample table.
+
+
+
+There are also sends which could be fed into individual program and affects its behaviour. These values which program can receive are:
 
 ===01_creationbang===
 Sends bang only once when module instance is created. IMPORTANT: do not use object [loadbang] in module program \, due to vt architecture it will bang every time ANY module is created.
