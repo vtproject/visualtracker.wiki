@@ -30,4 +30,4 @@ There are also sends which could be fed into individual program and affects its 
  * *06_moduleID*
  * *vt_seq_stop*
  
-(description of values is places as comment directly into module abstraction - check vt_module_template.pd ) 
+(description of values is placed directly into module abstraction as comment - check for example vt_module_template.pd ) 
