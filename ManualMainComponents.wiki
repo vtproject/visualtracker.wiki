@@ -2,7 +2,9 @@
 
 =Main components of VisualTracker=
 
-http://lh4.ggpht.com/_tDS-QHKpLKk/TBuCeV9b0mI/AAAAAAAAAEo/DUmMxFDyFcY/s640/scr1.png
+VisualTracker consists of several windows whcu can be displayed by clicking appropriate bang in GOP of main VisualTracker abstraction.
+
+http://lh6.ggpht.com/_tDS-QHKpLKk/TBuD3t_EBqI/AAAAAAAAAFA/712t3nL-hss/abs.png
 
  * [ManualTimelineWindow Timeline window]
  * [ManualControlsWindow Controls window]
