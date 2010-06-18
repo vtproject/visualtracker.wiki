@@ -14,6 +14,7 @@
   * [ManualModuleConcept Module concept]
    * [ManualConnector Connector]
    * [ManualModuleProgram Module program]
+   * [ManualCreationValues Creation values]
    * [ManualGraphicalUserInterface Graphical User Interface]
   * [ManualCoreModules Core Modules]
    * [ManualAudioTrack vt_audio_track]
