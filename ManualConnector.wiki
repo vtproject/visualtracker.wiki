@@ -12,10 +12,16 @@ Connector provides communication with VisualTracker program and perform operatio
  * Calculate event duration according to the global Beats Per Minute (BPM)
  * etc.
 
+Connector sends these values for each individual module abstraction:
 
- 
+=01_creationbang=
+Sends bang only once when module instance is created. IMPORTANT: do not use object [loadbang] in module program \, due to vt architecture it will bang every time ANY module is created.
 
-onnector is released and distributed together with VisualTracker main program and as the Connector abstraction is within module abstraction connected only by wireless sends/receives it preserves compatibility of of user module programs with future versions of VisualTracker. Number 1 is the version number which indicates compatibility of the connector.  
+=02_bangs=
+Sends bang at the beginning of every module event according to the horizontal position of module canvas on time line. When module is for example 2 bars long , multiplicated 3 times and begining is placed at the beginning of 5th bar then vt sends bang on 5th , 7th
+and 9th sequence. It means when BPM is 6O bangs are send 16, 24 and 32 seconds from the start.  
+
+Connector is released and distributed together with VisualTracker main program and as the Connector abstraction is within module abstraction connected only by wireless sends/receives it preserves compatibility of of user module programs with future versions of VisualTracker. Number 1 is the version number which indicates compatibility of the connector.  
 
 ----
 Code explanation:
