@@ -1,5 +1,9 @@
 #sidebar ManualTableOfContents
 
+=Module Program==
+
+Running of module program is actually purpose of dealing with VisualTracker. It can be any program time based program constructed within pd. It can play samples, video sequences,    
+
 ===01_creationbang===
 Sends bang only once when module instance is created. IMPORTANT: do not use object [loadbang] in module program \, due to vt architecture it will bang every time ANY module is created.
 
