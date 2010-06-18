@@ -8,11 +8,8 @@ To communicate with VisualTracker, receive global values such as BPM and PLAY/ST
 
 First of all in VisualTracker (respective in its Connector) there are some predefined receives which allows VisualTracker to recognise module program character and paerameters and also receives program outputs (audio and data) for further output management. Values which each program should transmit out are:
 
-===01_color===
-Color of module background and appropriate module canvas. Color is defined by preset - see vt subpatch [pd colortable]. On loadbang random preset is loaded.
-
-===02_fit==
-Time stretch switch. 0 (off): duration of module event is original \, 1 (on): duration is calculated according current BPM, number of bars and multi(plication). Graphical size of module canvas is recalculated according to the module event duration.
+ * *01_color* Color of module background and appropriate module canvas. Color is defined by preset - see vt subpatch [pd colortable]. On loadbang random preset is loaded.
+ * *02_fit* Time stretch switch. 0 (off): duration of module event is original \, 1 (on): duration is calculated according current BPM, number of bars and multi(plication). Graphical size of module canvas is recalculated according to the module event duration.
 
 ===03_bars===
 Defines how many bars last the module event. Active only when fit switch is on. Duration of module event is stretched to [bar time] * [numebr of bars].
