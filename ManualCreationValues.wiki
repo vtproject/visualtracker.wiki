@@ -1,13 +1,5 @@
-#summary One-sentence summary of this page.
+#sidebar ManualTableOfContents
 
-= Introduction =
+=Creation values=
 
-Add your content here.
-
-
-= Details =
-
-Add your content here.  Format your content with:
-  * Text in *bold* or _italic_
-  * Headings, paragraphs, and lists
-  * Automatic links to other wiki pages
+There are defined hard values for particular type of module in this part. Such as name of module instance set right after creation, original module event duration, initial switch values etc.  
