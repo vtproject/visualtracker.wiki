@@ -4,5 +4,6 @@ Library is list of core modules with create function.
 
 http://lh3.ggpht.com/_tDS-QHKpLKk/TBuCemdFk-I/AAAAAAAAAEs/Rk4ZbqUQ3_g/library.png
 
+When you click bang module of appropriate name is created in module window.
 
  
