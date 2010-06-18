@@ -1,1 +1,16 @@
 #sidebar ManualTableOfContents
+
+GUI
+
+This part is Graph On Parent (GOP) section of module abstraction. It defines how is module presented in Module Window. There are some recommended controls,switches and displays such as
+
+ * module name 
+ * name of module instance
+ * module ID
+ * color number
+ * timestretch controls (fit, bars, multiplication)
+ * execution
+
+More explanation direct
+
+but GOP can include anything. Size of GOP can be modified, but  
