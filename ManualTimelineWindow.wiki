@@ -1,10 +1,12 @@
 #sidebar ManualTableOfContents
 
-Timeline is essential part of !VisualTracker.
+Timeline is essential part of !VisualTracker. It's the place where the module canvases which define position of module events and to which outputs is module audio and date redirected.
+
+*Module canvases can be moved only in pd edit mode (CTRL+E)*. Canvases are snapping automatically to the begining of bars (horizontally) and tracks (vertically). When module canvas is plased in the row of particular track module appropriate module audio or data output is sent to the global output defined in track properties. Above time ruler there is area where can be placed unused module canvases. Outputs of these modules are muted.      
 
 http://lh5.ggpht.com/_tDS-QHKpLKk/TBuCerY3NXI/AAAAAAAAAEw/fsbmrfQeoes/timeline.png
 
-It consist of
+Timeline window consists of
 
  * *Time grid* divided horizontally to bars (beginning of each 4th resp. 16th bar is highlighted by red resp. orange color for easy matching the 4/4 rhythm) and vertically to tracks.
  * *Time grid* divided horizontally to bars (beginning of each 4th resp. 16th bar is highlighted by red resp. orange color for easy matching the 4/4 rhythm) and vertically to tracks.
