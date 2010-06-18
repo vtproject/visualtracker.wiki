@@ -2,7 +2,7 @@
 
 Timeline is essential part of !VisualTracker. It's the place where the module canvases which define position of module events and to which outputs is module audio and date redirected.
 
-*Module canvases can be moved by mouse only in pd edit mode (CTRL+E)* Be careful to not move any other parts of window when in edit mode !. Other controls such as sliders can be moved normally in performance mode.
+*Module canvases can be moved by mouse only in pd edit mode (CTRL+E) !* Be careful to not move any other parts of window when in edit mode !. Other controls such as sliders can be moved normally in performance mode.
 
 http://lh5.ggpht.com/_tDS-QHKpLKk/TBuCerY3NXI/AAAAAAAAAEw/fsbmrfQeoes/timeline.png
 
