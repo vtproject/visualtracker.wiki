@@ -8,6 +8,6 @@ Modules can be created in three basic ways:
 
  * *Manually* by insertion of object from pd menu (or CTRL+1) and naming it by the name of module (for example vt_fourgang). Module abstraction has to be loaded in pd library or placed in same folder as main !VisualTracker abstraction or you have to specify path.
 
- * *From library* by clicking appropriate bang. see ManualLibraryWindow
+ * *From library* by clicking appropriate bang. See ManualLibraryWindow.
 
  * *Automatically* by loading from file. This feature will be introduced in BETA version.
