@@ -14,12 +14,28 @@ Connector provides communication with VisualTracker program and perform operatio
 
 Connector sends these values for each individual module abstraction:
 
-==01_creationbang==
+===01_creationbang===
 Sends bang only once when module instance is created. IMPORTANT: do not use object [loadbang] in module program \, due to vt architecture it will bang every time ANY module is created.
 
 ===02_bangs===
 Sends bang at the beginning of every module event according to the horizontal position of module canvas on time line. When module is for example 2 bars long , multiplicated 3 times and begining is placed at the beginning of 5th bar then vt sends bang on 5th , 7th
-and 9th sequence. It means when BPM is 6O bangs are send 16, 24 and 32 seconds from the start.  
+and 9th sequence. It means when BPM is 6O bangs are send 16, 24 and 32 seconds from the start.
+
+===03_duration===
+Duration of module in milliseconds according to the switch "fit" (original or fited to current BPM). Rely on global BPM and "bars" value. Multi(plication) does not affect this value
+
+===04_position===
+Horizontal position of module canvas on timeline.
+
+===05_track===
+Vertical position of module canvas on timeline. Could be used for sending data to different outputs according to the particular track settings.
+
+===06_moduleID===
+Number generated uniquely for each instance of any module. Could be used for referring to particular module. Module ID can not be changed
+
+===vt_seq_stop===
+Sends bang when sequenencer stop button is pressed. Next "play bang" should trigger the module to perform from beginning (STOP is not PAUSE). All modules should implement this immediate stop function... (fyi: Sequence number is set to 0 after STOP)
+  
 
 Connector is released and distributed together with VisualTracker main program and as the Connector abstraction is within module abstraction connected only by wireless sends/receives it preserves compatibility of of user module programs with future versions of VisualTracker. Number 1 is the version number which indicates compatibility of the connector.  
 
