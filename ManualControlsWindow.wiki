@@ -1,1 +1,3 @@
 #sidebar ManualTableOfContents
+
+Controls window includes controls of !VisualTracker sequencer and displays position of timeline cursor.
