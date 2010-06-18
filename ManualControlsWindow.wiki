@@ -8,4 +8,9 @@ http://lh6.ggpht.com/_tDS-QHKpLKk/TBuCe_ev_2I/AAAAAAAAAE4/8uE6uvKfEQs/controls.p
  * *SELECTION toggle* switches between playing whole timeline from 1st to 2000th bar and region defined by loop sliders. When SELECTION is ON light blue canvas is displayed below time grid showing the loop region
  * *LOOPED toggle* switched ON forces sequencer jump after last bar to first one infinitely. Dependent on SELECTION toggle.
 
-Note SELECTION and LOOPED switches are performed only only when PLAY toggle is OFF (sequencer is stopped) in real time. When PLAY is ON you can move loop sliders, but region changes right after PLAY is switched to OFF.  
+Note SELECTION and LOOPED switches are performed only only when PLAY toggle is OFF (sequencer is stopped) in real time. When PLAY is ON you can move loop sliders, but region changes right after PLAY is switched to OFF. 
+
+ * *SEQUENCE* numbox shows current bar position of sequencer
+ * *TIME* numbox shows current position of cursor in format MINUTES:SECONDS:HUNDREDTHS
+
+ * *BPM* numbox shows and changes speed of sequencer in BPM (beats per minute) 
