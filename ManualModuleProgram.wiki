@@ -22,7 +22,7 @@ First of all in VisualTracker (respective in its Connector) there are some prede
 
 There are also sends which could be fed into individual program and affects its behaviour. These values which program can receive are:
 
- * *01_creationbangr*
+ * *01_creationbang*
  * *02_bangs*
  * *03_duration*
  * *04_position*
