@@ -1,10 +1,1 @@
 #sidebar ManualTableOfContents
-
-=Main components of VisualTracker=
-
- * [ManualTimelineWindow Timeline window]
- * [ManualControlsWindow Controls window]
- * [ManualModulesWindow Modules window]
- * [ManualLibraryWindow Library window]
- * [ManualSaveLoadComposition Save & Load composition]
- * [ManualProgram Program]
