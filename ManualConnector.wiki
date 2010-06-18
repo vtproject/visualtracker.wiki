@@ -1,1 +1,5 @@
 #sidebar ManualTableOfContents
+
+=Connector=
+
+Connector is abstraction called *visualtracker_connector1.pd* and has to be loaded into the module patch. Number 1 is the version number  
