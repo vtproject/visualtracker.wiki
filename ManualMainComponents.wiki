@@ -1,8 +1,8 @@
 #sidebar ManualTableOfContents
 
-=Main components of VisualTracker=
+=Main components=
 
-VisualTracker consists of several windows whcu can be displayed by clicking appropriate bang in GOP of main VisualTracker abstraction.
+VisualTracker consists of several windows which can be displayed by clicking appropriate bang in GOP of main VisualTracker abstraction.
 
 http://lh6.ggpht.com/_tDS-QHKpLKk/TBuD3t_EBqI/AAAAAAAAAFA/712t3nL-hss/abs.png
 
