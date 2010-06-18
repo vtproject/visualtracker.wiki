@@ -7,7 +7,7 @@ To force VisualTracker to do some action module has to be created and loaded int
 http://lh6.ggpht.com/_tDS-QHKpLKk/TBtFx0vDSPI/AAAAAAAAAEg/r3MRnsaP2LE/s576/OpenVisuaTrackerconcept.png
 
 Module consists of four parts:
- * Connector
- * Creation values
- * Graphical User Interface (GUI)
- * Module Program
+ * [ManualConnector Connector]
+ * [ManualCreationValues Creation values]
+ * [ManualGraphicalUserInterface Graphical User Interface]
+ * [ManualModuleProgram Module program]
