@@ -4,4 +4,4 @@ Controls window includes controls of !VisualTracker sequencer and displays curre
 
 http://lh6.ggpht.com/_tDS-QHKpLKk/TBuCe_ev_2I/AAAAAAAAAE4/8uE6uvKfEQs/controls.png
 
-* *PLAY toggle* starts and stops sequencer.
+ * *PLAY toggle* starts and stops sequencer.
