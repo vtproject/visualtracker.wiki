@@ -8,5 +8,6 @@ http://lh6.ggpht.com/_tDS-QHKpLKk/TBtFx0vDSPI/AAAAAAAAAEg/r3MRnsaP2LE/s576/OpenV
 
 Module consists of three parts:
  * Connector
+ * Creation values
  * Graphical User Interface (GUI)
  * Module Program
