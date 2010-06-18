@@ -4,4 +4,8 @@ Timeline is essential part of !VisualTracker.
 
 http://lh5.ggpht.com/_tDS-QHKpLKk/TBuCerY3NXI/AAAAAAAAAEw/fsbmrfQeoes/timeline.png
 
-It consist of 
+It consist of
+
+ * *Time grid* divided horizontally to bars (beginning of each 4th resp. 16th bar is highlighted by red resp. orange color for easy matching the 4/4 rhythm) and vertically to tracks.
+ * *Time grid* divided horizontally to bars (beginning of each 4th resp. 16th bar is highlighted by red resp. orange color for easy matching the 4/4 rhythm) and vertically to tracks.
+   
