@@ -11,5 +11,5 @@ http://lh5.ggpht.com/_tDS-QHKpLKk/TBuCerY3NXI/AAAAAAAAAEw/fsbmrfQeoes/timeline.p
 Timeline window consists of
 
  * *Time grid* divided horizontally to bars (beginning of each 4th resp. 16th bar is highlighted by red resp. orange color for easy matching the 4/4 rhythm) and vertically to tracks.
- * *Time grid* divided horizontally to bars (beginning of each 4th resp. 16th bar is highlighted by red resp. orange color for easy matching the 4/4 rhythm) and vertically to tracks.
+ * *Loop settings* represented by two Hsliders located above grid. Upper one defines start of the loop, lower end of the loop. Sliders are snapping to the bars. There is light blue area behind time grid which indicates loop. Area is visible only when looping is active (see ManualControlsWindow) 
    
