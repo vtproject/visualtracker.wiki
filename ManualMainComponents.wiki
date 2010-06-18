@@ -2,7 +2,7 @@
 
 =Main components=
 
-VisualTracker consists of several windows which can be displayed by clicking appropriate bang in GOP of main VisualTracker abstraction.
+VisualTracker consists of several windows which can be easily displayed by clicking appropriate bang in GOP of main VisualTracker abstraction.
 
 http://lh6.ggpht.com/_tDS-QHKpLKk/TBuD3t_EBqI/AAAAAAAAAFA/712t3nL-hss/abs.png
 
@@ -10,5 +10,6 @@ http://lh6.ggpht.com/_tDS-QHKpLKk/TBuD3t_EBqI/AAAAAAAAAFA/712t3nL-hss/abs.png
  * [ManualControlsWindow Controls window]
  * [ManualModulesWindow Modules window]
  * [ManualLibraryWindow Library window]
- * [ManualSaveLoadComposition Save & Load composition]
- * [ManualProgram Program]
+ * Save & Load composition (planned for BETA realease)
+
+There is also [ManualProgram Program] window with code guts inside abstraction.
