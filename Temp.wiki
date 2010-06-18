@@ -1,3 +1,13 @@
+http://lh4.ggpht.com/_tDS-QHKpLKk/TBuCeV9b0mI/AAAAAAAAAEo/DUmMxFDyFcY/s640/scr1.png
+
+http://lh3.ggpht.com/_tDS-QHKpLKk/TBuCemdFk-I/AAAAAAAAAEs/Rk4ZbqUQ3_g/library.png
+
+http://lh5.ggpht.com/_tDS-QHKpLKk/TBuCerY3NXI/AAAAAAAAAEw/fsbmrfQeoes/timeline.png
+
+http://lh5.ggpht.com/_tDS-QHKpLKk/TBuCe4G28II/AAAAAAAAAE0/nG-x6Koj4Nk/modules.png
+
+http://lh6.ggpht.com/_tDS-QHKpLKk/TBuCe_ev_2I/AAAAAAAAAE4/8uE6uvKfEQs/controls.png
+
 * *01_color* Color of module background and appropriate module canvas. Color is defined by preset - see vt subpatch [pd colortable]. On loadbang random preset is loaded.
  * *02_fit* Time stretch switch. 0 (off): duration of module event is original \, 1 (on): duration is calculated according current BPM, number of bars and multi(plication). Graphical size of module canvas is recalculated according to the module event duration.
 
