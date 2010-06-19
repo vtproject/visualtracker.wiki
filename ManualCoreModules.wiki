@@ -1,6 +1,7 @@
 #sidebar ManualTableOfContents
+=Core modules=
 
-Core modules are modules distributed together with !VisualTracker release. They are successfully tested with current version and are also included in library for quick loading.
+are modules distributed together with !VisualTracker release. They are successfully tested with current version and are also included in library for quick loading.
 
 http://lh3.ggpht.com/_tDS-QHKpLKk/TBuCemdFk-I/AAAAAAAAAEs/Rk4ZbqUQ3_g/library.png
 
