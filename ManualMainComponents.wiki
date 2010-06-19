@@ -6,7 +6,7 @@
 
 http://lh6.ggpht.com/_tDS-QHKpLKk/TBuD3t_EBqI/AAAAAAAAAFA/712t3nL-hss/abs.png
 
- Windows are:
+Main windows are:
  * [ManualTimelineWindow Timeline window]
  * [ManualControlsWindow Controls window]
  * [ManualModulesWindow Modules window]
