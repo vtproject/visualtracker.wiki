@@ -1,6 +1,6 @@
 #sidebar ManualTableOfContents
 
-GUI
+=Graphical User Interface=
 
 This part is Graph On Parent (GOP) section of module abstraction. It defines how is module presented in Module Window. There are some recommended controls,switches and displays such as
 
