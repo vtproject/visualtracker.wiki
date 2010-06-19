@@ -1,4 +1,5 @@
 #sidebar ManualTableOfContents
+=Timeline window=
 
 Timeline is essential part of !VisualTracker. It's the place where the module canvases are placed and to which outputs is module audio and data redirected.  Module canvases has the same name and ID number as appropriate modules and define the position of module events in time.
 
