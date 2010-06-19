@@ -3,6 +3,7 @@
  * [ManualOverview Overview]
  * [ManualTermDefinitions Term definitions]
  * [ManualInstallation Installation & requirements]
+ * [ManualHowToStart How to start]
  * [ManualMainComponents Main components]
   * [ManualTimelineWindow Timeline window]
   * [ManualControlsWindow Controls window]
