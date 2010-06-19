@@ -4,4 +4,7 @@
 
 This feature is not available yet, it is planned for BETA release.
 
-Saving of 
+----
+Code explanation
+
+If no better idea shows up object [coll] will be used for storing selected module values into external file together with other global values such as BPM, track names, colors, number and names of modules etc. During loading particular modules (defined in saved file) will be created by messages with arguments according saved values. This solution was already tested in PRE-BETA release. 
