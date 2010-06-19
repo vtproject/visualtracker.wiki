@@ -9,7 +9,13 @@ http://lh3.ggpht.com/_tDS-QHKpLKk/TB0rNTSsyNI/AAAAAAAAAGE/UjyV_mpaL_0/audio_trac
 
  * *Color* : number of color preset predefined in colortable (0-19). This control changes equally module GOP in modules window and module canvas in timeline window and links visually both entities together. When module object is created color is set randomly.
 
- * *Fit* : time stretch toggle. When switched on module event is stretched to the length of bars defined by "bars" numbox. Bar length is dynamically changed according to the current BPM. Length of module event could be visually checked by dynamically changing module canvas in timeline window. When *fit* is switched off event time is initial as set in program or by special control.
+ * *Fit* : time stretch toggle. When switched ON module event is stretched to the length of bars defined by "bars" numbox. Bar length is dynamically changed according to the current BPM. Length of module event could be visually checked by dynamically changing module canvas in timeline window. When fit is switched OFF event time is initial as set in program or by special control.
 
- * *Bars* : only active when *fit* is on. Defines number of bars the module event is stretched to.
+ * *Bars* : only active when fit is ON. Defines number of bars the module event is stretched to.
+
+ * *Mult* : multiplication. Only active when fit is ON. Defines how many times is basic module event multiplicated
+
+ * *%* : percentage. Only active when fit is ON. Displays difference between original and stretched length of an module event.
+
+ * *Module ID* :  
  
