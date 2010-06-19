@@ -2,7 +2,7 @@
 
 =Main components=
 
-!VisualTracker consists of several windows which can be easily displayed by clicking appropriate bang in GOP of main VisualTracker abstraction.
+!VisualTracker consists of several windows which can be easily displayed by clicking appropriate bang in GOP of main !VisualTracker abstraction.
 
 http://lh4.ggpht.com/_tDS-QHKpLKk/TB0D_kdkIPI/AAAAAAAAAFk/Izq1Gld3NnU/s512/help.png
 
