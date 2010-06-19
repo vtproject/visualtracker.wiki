@@ -17,6 +17,7 @@
    * [ManualModuleProgram Module program]
    * [ManualCreationValues Creation values]
    * [ManualGraphicalUserInterface Graphical User Interface]
+   * [ManualEssentialControls  Essential module controls]
   * [ManualCoreModules Core Modules]
    * [ManualVt_print_message vt_print_message]
    * [ManualVt_toggle vt_toggle]
