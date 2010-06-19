@@ -2,7 +2,7 @@
 
 =!VisualTracker overview=
 
-!VisualTracker is modular environment for sequencing various program events in time. It is built in [http://www.puredata.info pd]and has system called [ManualModuleConcept  !VisualTracker Connector] for integration of user built programs (modules). These modules gives !VisualTracker ability to play samples, video, trigger midi notes or control various program values or even hardware.
+!VisualTracker is modular environment for sequencing various program events in time. It is built in [http://www.puredata.info pd] and has system called [ManualModuleConcept  VisualTracker Connector] for integration of user built programs (modules). These modules gives !VisualTracker ability to play samples, video, trigger midi notes or control various program values or even hardware.
 
 http://lh4.ggpht.com/_tDS-QHKpLKk/TBz91ZumeYI/AAAAAAAAAFc/a6uP925BjZk/s800/timeline2.png
 
