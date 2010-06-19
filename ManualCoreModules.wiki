@@ -3,3 +3,14 @@
 Core modules are modules distributed together with !VisualTracker release. They are successfully tested with current version and are also included in library for quick loading.
 
 http://lh3.ggpht.com/_tDS-QHKpLKk/TBuCemdFk-I/AAAAAAAAAEs/Rk4ZbqUQ3_g/library.png
+
+In current ALPHA 1 release there are three the simplest "educational" modules which are more or less useless, but should help to understand the concept
+   * [ManualVt_print_message vt_print_message]
+   * [ManualVt_toggle vt_toggle]
+   * [ManualVt_fourbang vt_fourbang]
+
++ one advanced module using most of !VisualTracker features
+
+   * [ManualVt_audio_track_mono vt_audio_track_mono]
+
+ps.: [ManualVt_audio_track_mono vt_audio_track_mono] was actually main purpose to build !VisualTracker, whole concept of other modules came after. So practically !VisualTracker environment was built "around" this core module...
