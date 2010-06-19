@@ -11,7 +11,7 @@ This example will guide you how to play wav sample in !VisualTracker. It is assu
  # click bangs to open *timeline*, *library*, *modules* and *controls* windows
  # in *timeline* window move window sliders to far left and far up to see upper left corner of timeline.
  # in *library* window click vt_audio_track_mono bang
- # in *modules* window click LOAD bang
+ # in *modules* window click *load* bang
  # select wav file (note there has to be no spaces in path or filename)
  # go to *timeline* window and switch to pd edit mode (CTRL+e)
  # drag colored canvas by upper left corner by mouse and move it (for example) to second bar of track 1
