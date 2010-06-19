@@ -1,0 +1,7 @@
+#sidebar ManualTableOfContents
+
+=How to start=
+
+1) asfg
+2) fgaeg
+3) sdfgb
