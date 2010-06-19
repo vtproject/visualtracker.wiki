@@ -1,2 +1,7 @@
 #sidebar ManualTableOfContents
 =Installation & requirements=
+
+!VisualTracker is developed and tested in these environments:
+
+ * *MS Windows*: Win XP SP2, pd extended 0.41.4
+ * *GNU/Linux*: Ubuntu 10.04 Lucid Lynx, pd extended 0.42.5 rc4 
