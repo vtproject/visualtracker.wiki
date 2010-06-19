@@ -16,7 +16,7 @@ This example will guide you how to play wav sample in !VisualTracker. It is assu
  # go to *timeline* window and switch to pd edit mode (CTRL+e)
  # drag colored canvas by upper left corner by mouse and move it (for example) to second bar of track 1
  # open pd set_track_properties subpatch
- # set upper numbox (track properties) to 1
+ # set upper numbox (*Set properties for track*] to 1
  # set *output* numbox to 1
  # go to *controls* window and press *PLAY* toggle
  # when the timeline cursor hits the canvas you'll hear the vaw sample
