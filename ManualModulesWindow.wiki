@@ -1,6 +1,7 @@
 #sidebar ManualTableOfContents
 
-Modules window is place for module abstractions.
+=Modules window=
+is place for module abstractions.
 
 http://lh5.ggpht.com/_tDS-QHKpLKk/TBuCe4G28II/AAAAAAAAAE0/nG-x6Koj4Nk/modules.png
 
