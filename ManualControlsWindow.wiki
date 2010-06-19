@@ -1,5 +1,6 @@
 #sidebar ManualTableOfContents
 
+=Controls window=
 Controls window includes controls of !VisualTracker sequencer and displays current position of timeline cursor and current bpm.
 
 http://lh6.ggpht.com/_tDS-QHKpLKk/TBuCe_ev_2I/AAAAAAAAAE4/8uE6uvKfEQs/controls.png
