@@ -2,8 +2,10 @@
 
 =Graphical User Interface=
 
-This part is Graph On Parent (GOP) section of module abstraction. 
+This part is Graph On Parent (GOP) section of module abstraction.
+ 
 http://lh4.ggpht.com/_tDS-QHKpLKk/TBxvcovtbbI/AAAAAAAAAFU/FzPlzui9_bQ/gop.png
+
 It defines how is module presented in Module Window. There are some recommended controls,switches and displays such as
 
  * module name 
