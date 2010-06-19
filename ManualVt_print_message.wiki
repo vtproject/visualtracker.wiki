@@ -1,1 +1,7 @@
 #sidebar ManualTableOfContents
+
+=vt_print_message=
+http://lh3.ggpht.com/_tDS-QHKpLKk/TB0rOznCVPI/AAAAAAAAAGQ/o34nz7XbPKY/print_message.png
+*Prints message defined in symbolbox in pd console window*
+
+This module contains the simplest program
