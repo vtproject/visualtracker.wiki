@@ -1,1 +1,7 @@
 #sidebar ManualTableOfContents
+
+=Save & load composition=
+
+This feature is not available yet, it is planned for BETA release.
+
+Saving of 
