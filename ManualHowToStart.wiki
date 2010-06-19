@@ -2,7 +2,27 @@
 
 =How to start=
 
- * sdfg
-  # asfg
- # asfg
- # asfg
+This example will guide you how to play wav sample in !VisualTracker. It is assumed you have pd-extended installed and well configured on your system to play sounds and you have mono wav sound sample stored somewhere on the disc.  
+
+ # download current version of !VisualTracker
+ # unpack content to some folder (for example to your desktop)
+ # run pd-extended
+ # open !VisualTracker-help.pd from !VisualTracker folder in your desktop  
+ # click bangs to open TIMELINE, LIBRARY, MODULES and CONTROLS windows
+ # in TIMELINE window move window sliders to far left and far up to see upper left corner of timeline.
+ #
+ #
+ #
+ #
+ #
+ #
+ #
+ #
+ #
+ #
+ #
+ #
+ #
+ #
+ #
+ 
