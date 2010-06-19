@@ -1,1 +1,7 @@
 #sidebar ManualTableOfContents
+
+=!VisualTracker overview=
+
+!VisualTracker is modular tool for sequencing various program events in time. It is built in pd and is easy extendable by user built modules.
+
+http://lh4.ggpht.com/_tDS-QHKpLKk/TBz91ZumeYI/AAAAAAAAAFc/a6uP925BjZk/s800/timeline2.png 
