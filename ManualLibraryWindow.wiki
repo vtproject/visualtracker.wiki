@@ -1,5 +1,6 @@
 #sidebar ManualTableOfContents
 
+=Library window=
 Library is list of core modules with create function.
 
 http://lh3.ggpht.com/_tDS-QHKpLKk/TBuCemdFk-I/AAAAAAAAAEs/Rk4ZbqUQ3_g/library.png
@@ -16,4 +17,3 @@ Modules are created by [obj( messages. See subpatch pd program/pd module_creator
 To avoid multiple loadbangs (objects created by message needs to receive bang to their parent window to perform loadbang so all of the created objects receives loadbang every time any new module is created) there is switch in Connector/pd creationbang which accepts bang only first time. This creation bang should be also used in module programs (see module program receives)
 
 Delete is performed by [selectall, cut( message in modules window and moving all module canvases to one point and performing [mouse, mouseup, cut( message in timeline window. 
-
