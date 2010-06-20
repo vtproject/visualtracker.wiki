@@ -13,7 +13,7 @@ http://lh3.ggpht.com/_tDS-QHKpLKk/TB0rNTSsyNI/AAAAAAAAAGE/UjyV_mpaL_0/audio_trac
 
  * *Bars* : only active when fit is ON. Defines number of bars the module event is stretched to.
 
- * *Mult* : multiplication. Only active when fit is ON. Defines how many times is basic module event multiplicated
+ * *Mult* : multiplication. Only active when fit is ON. Defines how many times is basic module event multiplicated on timeline.
 
  * *%* : percentage. Only active when fit is ON. Displays difference between original and stretched length of an module event.
 
