@@ -1,1 +1,3 @@
 #sidebar ManualTableOfContents
+
+=How to build module=
