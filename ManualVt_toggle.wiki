@@ -22,7 +22,7 @@ http://lh5.ggpht.com/_tDS-QHKpLKk/TB0rN7So3ZI/AAAAAAAAAGM/KulsxZTB5_k/toggle.png
 
 ===Comment:===
 
-This module contains the simplest pd program which is actually just command print. As the print command is just one-shot event this module has no advanced controls. Its initial time is 0 and module canvas is just 1 pix wide.  
+This module introduces time stretching feature. When *fit* is OFF toggle is turned ON for time defined in *on time* controls. When *fit* is checked ON time of toggle is stretched to number of bars defined in *bars* control.   
 
 ===Code explanation:===
 
