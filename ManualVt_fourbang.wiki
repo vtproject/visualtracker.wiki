@@ -20,6 +20,7 @@ http://lh3.ggpht.com/_tDS-QHKpLKk/TB0rNg-jTPI/AAAAAAAAAGI/xDmmblY4AUo/fourbang.p
 
 ===Outputs===
  * *Visual* : bang.
+ * *Data* : bang is sent to abstraction data output according settings in timeline window 
 
 ===Comment:===
 
