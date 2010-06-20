@@ -29,5 +29,6 @@ There are also sends which could be fed into individual program and affects its 
  * *05_track*
  * *06_moduleID*
  * *vt_seq_stop*
+ * *from_bpm*
  
 (description of values is placed directly into module abstraction as comment - check for example vt_module_template.pd ) 
