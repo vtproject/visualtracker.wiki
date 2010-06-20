@@ -1,6 +1,6 @@
  * Screenshots
  * Downloads
- * User manual
+ * [ManualOverview User manual]
  * Release notes
  * How to contribute
  * Contact
