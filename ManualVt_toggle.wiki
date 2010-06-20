@@ -19,6 +19,7 @@ http://lh5.ggpht.com/_tDS-QHKpLKk/TB0rN7So3ZI/AAAAAAAAAGM/KulsxZTB5_k/toggle.png
 
 ===Outputs===
  * *Visual* : toggle indicates ON/OFF state
+ * *Data* : 0 or 1 values are sent to abstraction data output according settings in timeline window 
 
 ===Comment:===
 
