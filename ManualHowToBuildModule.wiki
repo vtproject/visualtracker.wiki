@@ -6,4 +6,4 @@ Just open vt_module_template.pd in !VisualTracker folder and create or copy your
 
 Then run !VisualTracker and in [ManualModulesWindow modules window] create object with name of your module patch (of course without .pd)
 
-That's it. Appropriate module canvas is created in [ManualTimelineWindow timeline window] and zour module is fully integrated into !VisualTracker environment. 
+That's it. Appropriate module canvas is created in [ManualTimelineWindow timeline window] and your module is fully integrated into !VisualTracker environment. 
