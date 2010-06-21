@@ -1,9 +1,8 @@
-
-===*!VisualTracker_(pre_alpha_100407) / 7. April 2010*===
+===*!VisualTracker 1 PREALPHA 100407 / 7. April 2010*===
 
 Removed loadbanged loading of preset that may caused crash on startup
 
 
-===*!VisualTracker_(pre_alpha_100404) / 6. April 2010*===
+===*!VisualTracker 1 PREALPHA 100404) / 6. April 2010*===
 
 Initial release. Rough concept of
