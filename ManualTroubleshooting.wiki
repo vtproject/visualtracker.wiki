@@ -1,1 +1,5 @@
 #sidebar ManualTableOfContents
+
+=Trouble shooting=
+
+We are waiting for your troubles in [http://code.google.com/p/visualtracker/issues/list issues part of this page].
