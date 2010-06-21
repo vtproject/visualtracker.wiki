@@ -1,10 +1,9 @@
-=How to contribute to VisualTracker project=
+=How to contribute to "VisualTracker project=
 
 VisualTracker is by nature of pd open source and we hope to attract more user and pd programmers to cooperate on this project. There is definitely a lot of chances for improvements and new ideas in general. And above all VisualTracker is just an environment and without modules built by other users it is not able to anything...
 
-So if you are
+We are looking for:
 
-===pd programmer who is building his own pd programs and want to use featured sequencer, timeline and other vt stuff==
- - download and install current version of VisualTracker and try to turn your program to module abstraction. (See tutorial here). Then send us this abstraction to feature it in future releases of VisualTracker as core module or just spread it to other users by your webpage or somehow.
+ * *Module creators*  - please send us our modules to include them in future releases of !VisualTracker
 
-===user who wants to us    
+ * *Testers* - please start issue
