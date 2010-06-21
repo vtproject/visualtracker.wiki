@@ -3,6 +3,6 @@
 Removed loadbanged loading of preset that may caused crash on startup
 
 
-[http://code.google.com/p/visualtracker/downloads/detail?name=VisualTracker_%28pre_alpha_100404%29.zip&can=1&q= !VisualTracker 1 PREALPHA 100404)] / 6. April 2010
+[http://code.google.com/p/visualtracker/downloads/detail?name=VisualTracker_%28pre_alpha_100404%29.zip&can=1&q= VisualTracker 1 PREALPHA 100404)] / 6. April 2010
 
 Initial release. Rough concept of
