@@ -4,7 +4,7 @@
 
 We are looking for:
 
- * *Module creators*  - please [Contact send] us our modules to include them in future releases of !VisualTracker
+ * *Module creators*  - please [Contact send] us your modules to include them in future releases of !VisualTracker
 
  * *Testers* - please start [http://code.google.com/p/visualtracker/issues/list issue] whenever you find some bug
 
