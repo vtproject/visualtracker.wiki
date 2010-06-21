@@ -4,6 +4,12 @@ VisualTracker is by nature of pd open source and we hope to attract more user an
 
 We are looking for:
 
- * *Module creators*  - please send us our modules to include them in future releases of !VisualTracker
+ * *Module creators*  - please [Contact send] us our modules to include them in future releases of !VisualTracker
 
- * *Testers* - please start issue
+ * *Testers* - please start [http://code.google.com/p/visualtracker/issues/list issue] whenever you find some bug
+
+ * *Users* - please let us know in [http://code.google.com/p/visualtracker/issues/list issue list] what feature do you miss and help us develop it.
+
+ * *Anybody* who want to contribute, comment or support the project. [Contact Send] us an email!
+
+Thanks a lot to everybody.
