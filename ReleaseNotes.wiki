@@ -1,8 +1,11 @@
 ===*!VisualTracker 1 PRE ALPHA 100407*===
 Date of release: 7. April 2010 / [http://code.google.com/p/visualtracker/downloads/detail?name=VisualTracker_%28pre_alpha_100407%29.zip&can=1&q= link]
+
 Removed loadbanged loading of preset that may caused crash on startup
+
 
 
 ===*!VisualTracker 1 PRE ALPHA 100404*===
 Date of release: 6. April 2010 / [http://code.google.com/p/visualtracker/downloads/detail?name=VisualTracker_%28pre_alpha_100404%29.zip&can=1&q= link]
+
 Initial release. Concept of modules and timeline and save/load solution introduced. Concept of audio track included. Only tested under Windows XP.
