@@ -1,7 +1,7 @@
  * Screenshots
  * Downloads
  * [ManualOverview User manual]
- * Release notes
+ * [ReleaseNotes Release notes]
  * [HowToContribute How to contribute]
  * [Contact Contact]
 
