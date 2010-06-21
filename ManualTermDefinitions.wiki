@@ -4,3 +4,4 @@
  * *s/r* : sends and receives, internal routing of program values
  * *GOP* : [http://en.flossmanuals.net/PureData/GraphOnParent Graph On Parrent], feature of pd
  * *BPM* : [http://en.wikipedia.org/wiki/Tempo Beats Per Minute], rhythmical time measurement
+ * more will be added soon
