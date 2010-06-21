@@ -1,7 +1,7 @@
 ===*!VisualTracker 1 ALPHA 1*===
 Date of release: xxxxx / [http://code.google.com/p/visualtracker/downloads/list?can=1&q=&colspec=Filename+Summary+Uploaded+Size+DownloadCount link]
 
-A lot of major changes and improvements. Redesign of global and modules GUI.
+A lot of major changes and improvements, redesign of GUI.
 
 New features:
  * Shared !VisualTracker Connector abstraction
