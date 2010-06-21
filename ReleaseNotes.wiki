@@ -1,5 +1,5 @@
 ===*!VisualTracker 1 ALPHA 1*===
-
+Date of release: xxxxx / [http://code.google.com/p/visualtracker/downloads/list?can=1&q=&colspec=Filename+Summary+Uploaded+Size+DownloadCount link]
 
 ===*!VisualTracker 1 PRE ALPHA 100407*===
 Date of release: 7. April 2010 / [http://code.google.com/p/visualtracker/downloads/detail?name=VisualTracker_%28pre_alpha_100407%29.zip&can=1&q= link]
