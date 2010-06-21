@@ -10,6 +10,6 @@ We are looking for:
 
  * *Users* - please let us know in [http://code.google.com/p/visualtracker/issues/list issue list] what feature do you miss and help us develop it.
 
- * *Anybody* who want to contribute, comment or support the project. [Contact Send] us an email!
+ * *Anybody* who want to contribute, comment or support the project. [Contact Send] us an email.
 
-Thanks a lot to everybody.
+We are looking forward to your feedback !
