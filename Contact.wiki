@@ -1,3 +1,4 @@
+#sidebar MainTableOfContents
 =Contact=
 
 Aleš Černý (ales.cerny//gmail.com)
