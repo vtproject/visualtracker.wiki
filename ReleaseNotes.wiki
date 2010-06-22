@@ -14,6 +14,7 @@ New features:
  * Audio and data management
  * 12 audio and 12 data outputs
  * Timeline graphic
+ * Sequencer loop mode
  * And many more ...
 
 ===*!VisualTracker PRE ALPHA 100407*===
