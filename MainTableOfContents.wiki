@@ -1,6 +1,4 @@
- * [http://code.google.com/p/visualtracker/ Project home]
  * [Screenshots Screenshots]
- * [http://code.google.com/p/visualtracker/downloads/list Downloads]
  * [ManualOverview User manual]
  * [ReleaseNotes Release notes]
  * [HowToContribute How to contribute]
