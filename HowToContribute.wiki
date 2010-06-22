@@ -1,3 +1,4 @@
+#sidebar MainTableOfContents
 =How to contribute to !VisualTracker project=
 
 !VisualTracker is by nature of pd open source and we hope to attract more user and pd programmers to cooperate on this project. There is definitely a lot of chances for improvements and new ideas in general. And above all !VisualTracker is just an environment and without modules built by other users it is not able to anything...
