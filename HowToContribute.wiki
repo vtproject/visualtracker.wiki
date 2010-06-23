@@ -1,3 +1,4 @@
+#labels Featured
 #sidebar MainTableOfContents
 =How to contribute to !VisualTracker project=
 
