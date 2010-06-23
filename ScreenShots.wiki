@@ -1,2 +1,10 @@
 #sidebar MainTableOfContents
 =Release notes=
+
+http://lh4.ggpht.com/_tDS-QHKpLKk/TBuCeV9b0mI/AAAAAAAAAEo/DUmMxFDyFcY/s640/scr1.png
+
+http://lh4.ggpht.com/_tDS-QHKpLKk/TBz91ZumeYI/AAAAAAAAAFc/a6uP925BjZk/s800/timeline2.png
+
+http://lh4.ggpht.com/_tDS-QHKpLKk/TB0D_kdkIPI/AAAAAAAAAFk/Izq1Gld3NnU/s512/help.png
+
+http://lh3.ggpht.com/_tDS-QHKpLKk/TB0j7Y3QzKI/AAAAAAAAAF8/DIBFElunjWU/s640/module_inside.png
