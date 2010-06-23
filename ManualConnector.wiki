@@ -14,7 +14,7 @@ Connector provides communication with VisualTracker program and perform operatio
 
 Check connector s/r in ManualModuleProgram
 
-Connector is released and distributed together with VisualTracker main program and as the Connector abstraction is within module abstraction connected only by wireless sends/receives it preserves compatibility of of user module programs with future versions of VisualTracker. Number 1 is the version number which indicates compatibility of the connector.  
+Connector is released and distributed together with VisualTracker main program and as the Connector abstraction is within module abstraction connected only by wireless sends/receives it preserves compatibility of user module programs with future versions of VisualTracker. Number 1 is the version number which indicates compatibility of the connector.  
 
 ----
 Code explanation:
