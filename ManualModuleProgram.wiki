@@ -6,7 +6,7 @@ Running of module program is actually purpose of dealing with VisualTracker. It 
 
 To communicate with VisualTracker, receive global values such as BPM and PLAY/STOP state, to use Timeline etc. there are some rules and specifications module program must match. 
 
-First of all in VisualTracker (respective in its Connector) there are some predefined receives which allows VisualTracker to recognise module program character and paerameters and also receives program outputs (audio and data) for further output management. Values which each program should transmit out are:
+First of all in VisualTracker (respective in its Connector) there are some predefined receives which allows VisualTracker to recognise module program character and parameters and also receives program outputs (audio and data) for further output management. Values which each program should transmit out are:
 
  * *01_color*
  * *02_fit*
