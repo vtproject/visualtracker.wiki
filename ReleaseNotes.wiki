@@ -3,7 +3,7 @@
 =Release notes=
 
 ===*!VisualTracker 1 ALPHA 1*===
-Date of release: xxxxx / [http://code.google.com/p/visualtracker/downloads/list?can=1&q=&colspec=Filename+Summary+Uploaded+Size+DownloadCount link]
+Date of release: 23. 7. 2010 / [http://code.google.com/p/visualtracker/downloads/detail?name=VisualTracker_1_ALPHA_1.zip&can=2&q=#makechanges link]
 
 A lot of major changes and improvements, redesign of GUI. Due to yet missing possibility of saving/loading compositions this release is meant to be used mainly for module development and overall testing. 
 
@@ -19,13 +19,13 @@ New features:
  * And many more ...
 
 ===*!VisualTracker PRE ALPHA 100407*===
-Date of release: 7. April 2010 / [http://code.google.com/p/visualtracker/downloads/detail?name=VisualTracker_%28pre_alpha_100407%29.zip&can=1&q= link]
+Date of release: 7. 4. 2010 / [http://code.google.com/p/visualtracker/downloads/detail?name=VisualTracker_%28pre_alpha_100407%29.zip&can=1&q= link]
 
 Removed loadbanged loading of preset that may caused crash on startup
 
 
 
 ===*!VisualTracker PRE ALPHA 100404*===
-Date of release: 6. April 2010 / [http://code.google.com/p/visualtracker/downloads/detail?name=VisualTracker_%28pre_alpha_100404%29.zip&can=1&q= link]
+Date of release: 6. 4. 2010 / [http://code.google.com/p/visualtracker/downloads/detail?name=VisualTracker_%28pre_alpha_100404%29.zip&can=1&q= link]
 
 Initial release. Concept of modules, timeline and save/load solution introduced. Concept of audio track included. Only tested under Windows XP. A lot of bugs.
