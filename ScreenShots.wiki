@@ -1,5 +1,5 @@
 #sidebar MainTableOfContents
-=Release notes=
+=Screenshots=
 
 http://lh4.ggpht.com/_tDS-QHKpLKk/TBuCeV9b0mI/AAAAAAAAAEo/DUmMxFDyFcY/s640/scr1.png
 
