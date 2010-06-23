@@ -19,6 +19,6 @@ This example will guide you how to play wav sample in !VisualTracker. It is assu
  # set upper numbox (*Set properties for track*) to 1
  # set *output* numbox to 1
  # go to *controls* window and press *PLAY* toggle
- # when the timeline cursor hits the canvas you'll hear the vaw sample from left speaker
+ # when the timeline cursor hits the canvas you'll hear the wav sample from left speaker
  # try to play with some switches in *modules* window and see what's happening....
  
