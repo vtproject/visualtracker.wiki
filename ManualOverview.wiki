@@ -7,4 +7,4 @@
 
 http://lh4.ggpht.com/_tDS-QHKpLKk/TBz91ZumeYI/AAAAAAAAAFc/a6uP925BjZk/s800/timeline2.png
 
-!VisualTracker is a pd abstraction and it is meant to be used together or inside with other pd program such as audio mixers or video patches.
+!VisualTracker is a pd abstraction and it is meant to be used inside or together with other pd program such as audio mixers or video patches.
