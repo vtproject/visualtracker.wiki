@@ -7,12 +7,23 @@ Here you can store your composition made in !VisualTtacker to an external file o
 External storage file is plain text file and can have any name and extension. Usually are storage files placed in /storage.
 
 In each storage file are stored these values:
- * Global BPM
- * For each track (1-36):
-  * Name
-  * Output channel
-  * Color
- * For each module loaded in module window:
+ * global BPM
+ * for each track (1-36):
+  * name
+  * output channel
+  * color
+ * for each module loaded in module window:
+  * module filename
+  * x position on timeline
+  * y position on timeline
+  * color number
+  * fit switch state
+  * bars value
+  * multiplication value
+  * module name
+  * various numbers of module dependent values
+  * end of a list identifier including height of module canvas in pixels
+
 
 
 
