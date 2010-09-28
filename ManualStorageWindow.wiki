@@ -32,22 +32,22 @@ You can also delete/clear composition and track properties by bangs in storage w
 ----
 Code explanation
 
-Storage system consists of modular storage abstractions placed in /abs folder. Storage.pd controls global values and mstorage.pd controls values inside modules. All the values are sent to {{{[coll]}}} object located in [program] sub-patch by clicking *save_composition* bang and stored by dialogue window.
+Storage system consists of modular storage abstractions placed in /abs folder. Storage.pd controls global values and mstorage.pd controls values inside modules. All the values are sent to {{{[coll]}}} object located in {{{[program]}}} sub-patch by clicking *save_composition* bang and stored by dialogue window.
 
-After *load_composition* bang global values are loaded directly into appropriate places and stored module values are used as creation arguments of objects created by data_storage sub-patch in ![program].
+After *load_composition* bang global values are loaded directly into appropriate places and stored module values are used as creation arguments of objects created by data_storage sub-patch in {{{[program]}}}.
 
-[storage] abstraction has one inlet where values desired to store are sent. They are temporarily stored in [float] resp. [symbol] and sent to [coll] on *save_composition* bang. To its outlet is sent stored value on *load_composition* bang. 
+[storage] abstraction has one inlet where values desired to store are sent. They are temporarily stored in {{{[float]}}} resp. {{{[symbol]}}} and sent to {{{[coll]}}} on *save_composition* bang. To its outlet is sent stored value on *load_composition* bang. 
 
-[storage] abstraction parametrs:
+{{{[storage]}}} abstraction parametrs:
  # *identifier* - symbol which defines typo of value. This identifier can be used in further routing of values upon loading. For global values identifier "global" has to be used.
- # *preset number* - it's simply a number of row in [coll] file and it defines uniqueness of each preset. Naturally can't be doubled.
+ # *preset number* - it's simply a number of row in {{{[coll]}}} file and it defines uniqueness of each preset. Naturally can't be doubled.
  # *number/symbol switch* - defines if value sent to inlet of abstraction should be number or symbol. Need to be determined because pd handles symbols and numbers differently.
 
-Whilst [storage] abstraction is universal and can be used in any pd patch [mstorage] is modified to handle values of dynamically module abstractions.
+Whilst {{{[storage] abstraction is universal and can be used in any pd patch {{{[mstorage]}}} is modified to handle values of dynamically module abstractions.
 
-[mstorage] abstraction parametrs:
- # *module ID* - assigns preset to particular module. Used for grouping values by their module classification in [coll] file.
- # *preset number* - defines uniqueness of each preset. Number of row in [coll] file is counted from this parameter and ID number. Naturally can't be doubled.
- # *module creation parameter* - it's the actual value stored in [coll] file, but here value is extracted from module creation parameter. 
+{{{[mstorage]}}} abstraction parametrs:
+ # *module ID* - assigns preset to particular module. Used for grouping values by their module classification in {{{[coll]}}} file.
+ # *preset number* - defines uniqueness of each preset. Number of row in {{{[coll]}}} file is counted from this parameter and ID number. Naturally can't be doubled.
+ # *module creation parameter* - it's the actual value stored in {{{[coll]}}} file, but here value is extracted from module creation parameter. 
  # *number/symbol switch* - defines if value sent to inlet of abstraction should be number or symbol. Need to be determined because pd handles symbols and numbers differently.   
   
