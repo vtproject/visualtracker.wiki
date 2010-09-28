@@ -2,9 +2,13 @@
 #sidebar MainTableOfContents
 =Screenshots=
 
+http://lh4.ggpht.com/_tDS-QHKpLKk/TKGd83DvjLI/AAAAAAAAAG0/pzkuXYM1RyM/VT_OSX.png
+
 http://lh4.ggpht.com/_tDS-QHKpLKk/TBuCeV9b0mI/AAAAAAAAAEo/DUmMxFDyFcY/s640/scr1.png
 
 http://lh4.ggpht.com/_tDS-QHKpLKk/TBz91ZumeYI/AAAAAAAAAFc/a6uP925BjZk/s800/timeline2.png
+
+http://lh4.ggpht.com/_tDS-QHKpLKk/TKGd9HS2NdI/AAAAAAAAAG4/tyq4BEQPHNc/s640/VT_OSX2.png
 
 http://lh4.ggpht.com/_tDS-QHKpLKk/TB0D_kdkIPI/AAAAAAAAAFk/Izq1Gld3NnU/s512/help.png
 
