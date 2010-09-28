@@ -9,4 +9,6 @@ VT 1 ALPHA 2
  * *Mac OS X*: Tiger 10.4.11, pd extended 0.42.5 rc3  
 
 VT 1 ALPHA 1
+ * *MS Windows*: Win XP SP2, pd extended 0.42.5
  * *GNU/Linux*: Ubuntu 10.04 Lucid Lynx, pd extended 0.42.5 rc4
+ * *Mac OS X*: Tiger 10.4.11, pd extended 0.42.5 rc3  
