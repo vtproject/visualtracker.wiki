@@ -1,7 +1,7 @@
 #sidebar ManualTableOfContents
 =Timeline window=
 
-Timeline is an essential part of !VisualTracker. It's the place where the module canvases are placed and where routing audio and data through outputs takes place.  Module canvases have the same name and ID number as appropriate modules and define the position of module events in time.
+Timeline is an essential part of !VisualTracker. It's the place where the module canvases are placed and where routing audio and data through outputs take place.  Module canvases have the same name and ID number as appropriate modules and define the position of module events in time.
 
 *Module canvases can be moved by mouse only in pd edit mode (CTRL+E) !* Be careful to not move any other parts of window when in edit mode !. Other controls such as sliders can be moved normally in performance mode.
 
