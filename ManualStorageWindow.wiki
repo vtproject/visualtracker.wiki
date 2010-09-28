@@ -4,6 +4,8 @@
 
 Here you can store your composition made in !VisualTtacker to an external file on hard drive and load it back later.
 
+http://lh4.ggpht.com/_tDS-QHKpLKk/TKH2aTxFMFI/AAAAAAAAAHk/AXlx90eD05U/w7-storage_window.jpg
+
 External storage file is plain text file and can have any name and extension. Usually are storage files placed in /storage folder.
 
 In each storage file are stored these values:
@@ -36,7 +38,9 @@ Storage system consists of modular storage abstractions placed in /abs folder. S
 
 After *load_composition* bang global values are loaded directly into appropriate places and stored module values are used as creation arguments of objects created by data_storage sub-patch in {{{[program]}}}.
 
-Storage abstractions have one inlet where values desired to store are sent. They are temporarily stored in {{{[float]}}} resp. {{{[symbol]}}} and sent to {{{[coll]}}} on *save_composition* bang. Outlet sends stored values on *load_composition* bang. 
+Storage abstractions have one inlet where values desired to store are sent. They are temporarily stored in {{{[float]}}} resp. {{{[symbol]}}} and sent to {{{[coll]}}} on *save_composition* bang. Outlet sends stored values on *load_composition* bang.
+
+http://lh3.ggpht.com/_tDS-QHKpLKk/TKH2aRREBLI/AAAAAAAAAHg/gvmLrQMrWMs/w7-storage.jpg 
 
 {{{[storage]}}} abstraction parameters are:
  # *identifier* - symbol which defines type of value. This identifier can be used in further routing of values upon loading. For global values identifier "global" has to be used.
@@ -44,6 +48,8 @@ Storage abstractions have one inlet where values desired to store are sent. They
  # *number/symbol switch* - defines if value sent to inlet of abstraction should be number or symbol. Need to be determined because pd handles symbols and numbers differently.
 
 Whilst {{{[storage]}}} abstraction is universal and can be used in any pd patch {{{[mstorage]}}} is modified to handle values of dynamically created module abstractions.
+
+http://lh6.ggpht.com/_tDS-QHKpLKk/TKH2aTAjnkI/AAAAAAAAAHc/Yt0nP-Ex9Lk/w7-mstorage.jpg
 
 {{{[mstorage]}}} abstraction parameters are:
  # *module ID* - assigns preset to particular module. Used for grouping values by their module classification in {{{[coll]}}} file.
