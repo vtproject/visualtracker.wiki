@@ -4,7 +4,7 @@
 
 Here you can store your composition made in !VisualTtacker to an external file on hard drive and load it back later.
 
-External storage file is plain text file and can have any name and extension. Usually are storage files placed in /storage.
+External storage file is plain text file and can have any name and extension. Usually are storage files placed in /storage directory.
 
 In each storage file are stored these values:
  * global BPM
