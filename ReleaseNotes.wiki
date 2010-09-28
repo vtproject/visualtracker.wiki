@@ -2,6 +2,22 @@
 #sidebar MainTableOfContents
 =Release notes=
 
+===*!VisualTracker 1 ALPHA 2*===
+Date of release: 28. 9. 2010 / 
+
+This release has all the core functions planned for version 1. Focus made on functionality not usability.
+
+New features:
+ * Shared !VisualTracker Connector abstraction
+ * Controls window
+ * Library
+ * Track properties
+ * Audio and data management
+ * 12 audio and 12 data outputs
+ * Timeline graphic
+ * Sequencer loop mode
+ * And many more ...
+
 ===*!VisualTracker 1 ALPHA 1*===
 Date of release: 23. 7. 2010 / [http://code.google.com/p/visualtracker/downloads/detail?name=VisualTracker_1_ALPHA_1.zip&can=2&q=#makechanges link]
 
