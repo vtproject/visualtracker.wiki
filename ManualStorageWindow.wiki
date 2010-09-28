@@ -36,7 +36,7 @@ Storage system consists of modular storage abstractions placed in /abs folder. S
 
 After *load_composition* bang global values are loaded directly into appropriate places and stored module values are used as creation arguments of objects created by data_storage sub-patch in {{{[program]}}}.
 
-Storage abstractions have one inlet where values desired to store are sent. They are temporarily stored in {{{[float]}}} resp. {{{[symbol]}}} and sent to {{{[coll]}}} on *save_composition* bang. To its outlet is sent stored value on *load_composition* bang. 
+Storage abstractions have one inlet where values desired to store are sent. They are temporarily stored in {{{[float]}}} resp. {{{[symbol]}}} and sent to {{{[coll]}}} on *save_composition* bang. Outlet sends stored values on *load_composition* bang. 
 
 {{{[storage]}}} abstraction parameters are:
  # *identifier* - symbol which defines typo of value. This identifier can be used in further routing of values upon loading. For global values identifier "global" has to be used.
