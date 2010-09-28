@@ -23,6 +23,7 @@
    * [ManualVt_toggle vt_toggle]
    * [ManualVt_fourbang vt_fourbang]
    * [ManualVt_audio_track_mono vt_audio_track_mono]
+   * [ManualVt_chorder vt_chorder]
   * [ManualHowToBuildModule How to build module]
   * [ManualModuleResources Module resources]
  * [ManualTipsTricks Tips & tricks]
