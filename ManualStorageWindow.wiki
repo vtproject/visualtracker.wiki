@@ -43,7 +43,7 @@ After *load_composition* bang global values are loaded directly into appropriate
  # *preset number* - it's simply a number of row in {{{[coll]}}} file and it defines uniqueness of each preset. Naturally can't be doubled.
  # *number/symbol switch* - defines if value sent to inlet of abstraction should be number or symbol. Need to be determined because pd handles symbols and numbers differently.
 
-Whilst {{{[storage] abstraction is universal and can be used in any pd patch {{{[mstorage]}}} is modified to handle values of dynamically module abstractions.
+Whilst {{{[storage]}}} abstraction is universal and can be used in any pd patch {{{[mstorage]}}} is modified to handle values of dynamically module abstractions.
 
 {{{[mstorage]}}} abstraction parametrs:
  # *module ID* - assigns preset to particular module. Used for grouping values by their module classification in {{{[coll]}}} file.
