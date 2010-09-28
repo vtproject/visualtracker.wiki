@@ -6,7 +6,7 @@ Just open vt_module_template.pd in !VisualTracker folder and create or copy your
 
 Use predefined sands and receives (explanation is directly in patch).
 
-Use {{{[mstorage]}}} abstraction to send and receive values to be stored within composition.  Check [ManualStorageWindow storage window] for more info. 
+Use {{{[mstorage]}}} abstraction to send and receive values to be stored within composition.  Check [ManualStorageWindow storage window] for more code explanation. 
 
 Save pd patch with unique name (!VisualTracker modules usually starts with vt) to !VisualTracker folder.
 
