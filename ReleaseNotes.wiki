@@ -12,6 +12,7 @@ New features:
  * Output display in module GUI
  * vt_chorder module added to core modules
  * Minor bug fixes and GUI improvements
+ * Compatibility upgraded to pd-extended 0.42.5
 
 ===*!VisualTracker 1 ALPHA 1*===
 Date of release: 23. 7. 2010 / [http://code.google.com/p/visualtracker/downloads/detail?name=VisualTracker_1_ALPHA_1.zip&can=2&q=#makechanges link]
