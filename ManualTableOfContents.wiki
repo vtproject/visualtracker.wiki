@@ -9,7 +9,7 @@
   * [ManualControlsWindow Controls window]
   * [ManualModulesWindow Modules window]
   * [ManualLibraryWindow Library window]
-  * [ManualSaveLoadComposition Save & Load composition]
+  * [ManualStorageWindow Storage window]
   * [ManualProgram Program]
  * [ManualExtrenalComponents External components]
   * [ManualModuleConcept Module concept]
