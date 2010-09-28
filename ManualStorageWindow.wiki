@@ -2,7 +2,19 @@
 
 =Storage window=
 
-This feature is not available yet, it is planned for BETA release.
+Here you can store your composition made in !VisualTtacker to an external file on hard drive and load it back later.
+
+External storage file is plain text file and can have any name and extension. Usually are storage files placed in /storage.
+
+In each storage file are stored these values:
+ * Global BPM
+ * For each track (1-36):
+  * Name
+  * Output channel
+  * Color
+ * For each module loaded in module window:
+
+
 
 ----
 Code explanation
