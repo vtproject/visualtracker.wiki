@@ -2,7 +2,13 @@
 
 =How to build module=
 
-Just open vt_module_template.pd in !VisualTracker folder and create or copy your own pd program into. Use predefined sands and receives (explanation is directly in patch). Save pd patch with unique name (!VisualTracker modules usually starts with vt) to !VisualTracker folder.
+Just open vt_module_template.pd in !VisualTracker folder and create or copy your own pd program into. 
+
+Use predefined sands and receives (explanation is directly in patch).
+
+Use {{{[mstorage]}}} abstraction to send and receive values to be stored within composition.  Check ModuleStorageWindow for more info. 
+
+Save pd patch with unique name (!VisualTracker modules usually starts with vt) to !VisualTracker folder.
 
 Then run !VisualTracker and in [ManualModulesWindow modules window] create object with name of your module patch (of course without .pd)
 
