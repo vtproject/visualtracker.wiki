@@ -48,5 +48,6 @@ Whilst [storage] abstraction is universal and can be used in any pd patch [mstor
 [mstorage] abstraction parametrs:
  # *module ID* - assigns preset to particular module. Used for grouping values by their module classification in [coll] file.
  # *preset number* - defines uniqueness of each preset. Number of row in [coll] file is counted from this parameter and ID number. Naturally can't be doubled.
- # *module creation parameter* - it's THE value stored in ú) inlet of abstraction should be number or symbol. Need to be determined because pd handles symbols and numbers differently.    
+ # *module creation parameter* - it's the actual value stored in [coll] file, but here value is extracted from module creation parameter. 
+ # *number/symbol switch* - defines if value sent to inlet of abstraction should be number or symbol. Need to be determined because pd handles symbols and numbers differently.   
   
