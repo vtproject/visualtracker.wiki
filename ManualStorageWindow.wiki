@@ -32,9 +32,9 @@ You can also delete/clear composition and track properties by bangs in storage w
 ----
 Code explanation
 
-Storage system consists of modular storage abstractions placed in /abs folder. Storage.pd controls global values and mstorage.pd controls values inside modules. All the values are sent to [coll] object located in [program] sub-patch by clicking *save_composition* bang and stored by dialogue window.
+Storage system consists of modular storage abstractions placed in /abs folder. Storage.pd controls global values and mstorage.pd controls values inside modules. All the values are sent to *coll* object located in [program] sub-patch by clicking *save_composition* bang and stored by dialogue window.
 
-After *load_composition* bang global values are loaded directly into appropriate places and stored module values are used as creation arguments of objects created by data_storage sub-patch in [program].
+After *load_composition* bang global values are loaded directly into appropriate places and stored module values are used as creation arguments of objects created by data_storage sub-patch in ![program].
 
 [storage] abstraction has one inlet where values desired to store are sent. They are temporarily stored in [float] resp. [symbol] and sent to [coll] on *save_composition* bang. To its outlet is sent stored value on *load_composition* bang. 
 
