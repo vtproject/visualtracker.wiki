@@ -40,7 +40,7 @@ After *load_composition* bang global values are loaded directly into appropriate
 
 [storage] abstraction parametrs:
  # *identifier* - symbol which defines typo of value. This identifier can be used in further routing of values upon loading. For global values identifier "global" has to be used.
- # *preset number* - it's simply number of row in [coll] file and it defines uniqueness of each preset. Naturally can't be doubled.
+ # *preset number* - it's simply a number of row in [coll] file and it defines uniqueness of each preset. Naturally can't be doubled.
  # *number/symbol switch* - defines if value sent to inlet of abstraction should be number or symbol. Need to be determined because pd handles symbols and numbers differently.
 
 Whilst [storage] abstraction is universal and can be used in any pd patch [mstorage] is modified to handle values of dynamically module abstractions.
