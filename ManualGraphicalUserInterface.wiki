@@ -17,4 +17,4 @@ It defines how is module presented in Module Window. There are some recommended 
 
 (description of values is placed directly into module abstraction as comment - check for example vt_module_template.pd )
 
-GOP can include any pd graphic. Size of GOP should not be modified, because of fixed distances of module creator feature.  
+GOP can include any pd graphic.  
