@@ -11,7 +11,7 @@ Main windows are:
  * [ManualControlsWindow Controls window]
  * [ManualModulesWindow Modules window]
  * [ManualLibraryWindow Library window]
- * [ManualSaveLoadComposition Save & Load composition] (planned for BETA realease)
+ * [ManualStorageWindow] 
 
 There is also [ManualProgram Program] window with code guts inside abstraction.
 
