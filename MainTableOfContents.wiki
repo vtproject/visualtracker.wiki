@@ -1,5 +1,5 @@
  * [ScreenShots Screenshots]
- * [ManualOverview User manual]
+ * [ManualOverview Documentation]
  * [ReleaseNotes Release notes]
  * [HowToContribute How to contribute]
  * [Contact Contact]
