@@ -1,6 +1,6 @@
 #summary Table of user manual contents
 
- * [ManualOverview Overview]
+ * [Documentation Overview]
  * [ManualTermDefinitions Term definitions]
  * [ManualInstallation Installation & requirements]
  * [ManualHowToStart How to start]
