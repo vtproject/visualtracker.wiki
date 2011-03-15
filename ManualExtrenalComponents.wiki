@@ -3,4 +3,4 @@
 =External Components=
 of !VisualTracker are abstractions containing beside performing program code [ManualConnector  Visual Tracker Connector] abstraction and matching standardized sends and receives as described [ManualModuleConcept further]. These abstractions are called *modules* and should be placed (created) in [ManualModulesWindow Modules Window]
 
-http://lh3.ggpht.com/_tDS-QHKpLKk/TB0j7Y3QzKI/AAAAAAAAAF8/DIBFElunjWU/s640/module_inside.png
+https://lh5.googleusercontent.com/_tDS-QHKpLKk/TX_dhUmAugI/AAAAAAAAAJw/_7x0DFmgZ9g/s512/module.png.png
