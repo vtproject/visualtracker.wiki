@@ -4,7 +4,7 @@
 
 Here you can store your composition made in !VisualTtacker to an external file on hard drive and load it back later.
 
-http://lh4.ggpht.com/_tDS-QHKpLKk/TKH2aTxFMFI/AAAAAAAAAHk/AXlx90eD05U/w7-storage_window.jpg
+https://lh3.googleusercontent.com/_tDS-QHKpLKk/TX_OGCmvDqI/AAAAAAAAAJE/Hxs0RPH5vqk/storage.png
 
 External storage file is plain text file and can have any name and extension. Usually are storage files placed in /storage folder.
 
@@ -16,20 +16,20 @@ In each storage file are stored these values:
   * color
  * for each module loaded in module window:
   * module filename
-  * x position on timeline
-  * y position on timeline
-  * color number
-  * fit switch state
-  * bars value
-  * multiplication value
-  * module name
-  * various numbers of module dependent values
+  * user value 1
+  * user value 2
+  * user value 3
+  * ...
+  * user value n
   * end of a list identifier including height of module canvas in pixels
 
 Please note when loading composition all modules and track settings are deleted first and then created according the values stored in storage file.
 
+*reaload_composition* causes saving current composition to temporary file and loading it back immediately. This can be used for "extracting" user values to module arguments before duplication or just for automaticaly sorting module abstractions in module window.  
+
 You can also delete/clear composition and track properties by bangs in storage window.
 
+Automatic backup saves actual composition to *automatic_save.tmp* file in storage folder every 300 seconds. Backup time can be changed in [pd data_storage] subpatch of program.  
 
 ----
 Code explanation
