@@ -2,7 +2,7 @@
 
 =Module Program==
 
-Running of module program is actually purpose of dealing with VisualTracker. It can be any time based program constructed within pd. It can play samples, video sequences, trigger midi signals, control external devices or whatsoever...
+Running of module program is actually purpose of dealing with !VisualTracker. It can be any time based program constructed within pd. It can play samples, video sequences, trigger midi signals, control external devices or whatsoever...
 
 To communicate with VisualTracker, receive global values such as BPM and PLAY/STOP state, to use Timeline etc. there are some rules and specifications module program must match. 
 
