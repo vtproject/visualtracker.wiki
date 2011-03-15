@@ -7,7 +7,7 @@ https://lh4.googleusercontent.com/_tDS-QHKpLKk/TX_OGJJEYOI/AAAAAAAAAJA/nlS_xQJ6_
 
 When you click bang module of appropriate name is created in module window.
 
-*delete all* bang deletes all modules from modules window and their appropriate canvases from timeline window. 
+*delete all modules+canvases* bang deletes all modules from modules window and their appropriate canvases from timeline window. 
 
 ----
 Code explanation:
