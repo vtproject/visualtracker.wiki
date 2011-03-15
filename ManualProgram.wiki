@@ -1,4 +1,6 @@
 #sidebar ManualTableOfContents
 =Program=
 
-This page will contain notes on pd guts of !VisualTracker. Meanwhile check the *pd program* subpatch for more info.
+*Program subpatch* is located in main !VisualTracker patch and contains all the program code of aplication.
+
+https://lh6.googleusercontent.com/_tDS-QHKpLKk/TX_cuQTp33I/AAAAAAAAAJs/lHh21YjwZyA/s512/program.png
