@@ -49,11 +49,14 @@ http://lh3.ggpht.com/_tDS-QHKpLKk/TKH2aRREBLI/AAAAAAAAAHg/gvmLrQMrWMs/w7-storage
 
 Whilst {{{[storage]}}} abstraction is universal and can be used in any pd patch {{{[mstorage]}}} is modified to handle values of dynamically created module abstractions.
 
-http://lh6.ggpht.com/_tDS-QHKpLKk/TKH2aTAjnkI/AAAAAAAAAHc/Yt0nP-Ex9Lk/w7-mstorage.jpg
+https://lh4.googleusercontent.com/_tDS-QHKpLKk/TX_azpeSbWI/AAAAAAAAAJg/sKr3JI3aXBE/mstorage.png
 
 {{{[mstorage]}}} abstraction parameters are:
  # *module ID* - assigns preset to particular module. Used for grouping values by their module classification in {{{[coll]}}} file.
  # *preset number* - defines uniqueness of each preset. Number of row in {{{[coll]}}} file is counted from this parameter and ID number. Naturally can't be doubled.
- # *module creation parameter* - it's the actual value stored in {{{[coll]}}} file, but here value is extracted from module creation parameter. 
- # *number/symbol switch* - defines if value sent to inlet of abstraction should be number or symbol. Need to be determined because pd handles symbols and numbers differently.   
+ # *module creation argument* - it's the actual value stored in {{{[coll]}}} file, but here value is extracted from module creation parameter. 
+ # *number/symbol switch* - defines if value sent to inlet of abstraction should be number or symbol. Need to be determined because pd handles symbols and numbers differently.
+ # *initial number* - active only if switch="number". If switch="symbol" this parameter must be 0
+ # *initial symbol* active only if switch="symbol" 
   
+Initial numbers or symbols are loaded as values right after creation of module. 
