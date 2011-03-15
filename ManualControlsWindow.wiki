@@ -1,9 +1,9 @@
 #sidebar ManualTableOfContents
 
 =Controls window=
-includes controls of !VisualTracker sequencer and displays current position of timeline cursor and current bpm.
+includes controls of !VisualTracker sequencer, displays current position of sequencer and allows to change global BPM.
 
-http://lh6.ggpht.com/_tDS-QHKpLKk/TBuCe_ev_2I/AAAAAAAAAE4/8uE6uvKfEQs/controls.png
+https://lh5.googleusercontent.com/_tDS-QHKpLKk/TX_OEsBPYaI/AAAAAAAAAIo/B3JD09flKlE/controls.png
 
  * *PLAY toggle* starts and stops sequencer. When toggled ON sequencer starts on position 1 (when SELECTION OFF) or on the position defined by upper loop slider (when SELECTION ON). When toggled OFF sequencer jumps immediately to value 0.
 
@@ -13,7 +13,17 @@ http://lh6.ggpht.com/_tDS-QHKpLKk/TBuCe_ev_2I/AAAAAAAAAE4/8uE6uvKfEQs/controls.p
 
 Note SELECTION and LOOPED switches are performed only when PLAY toggle is OFF (sequencer is stopped) in real time. When PLAY is ON you can move loop sliders, but region changes right after PLAY is switched to OFF. 
 
- * *SEQUENCE* numbox shows current bar position of sequencer
+ * *BAR/BEAT* box shows current bar position of sequencer and number of beat per bar (1-4)
  * *TIME* numbox shows current position of cursor in format MINUTES:SECONDS:HUNDREDTHS
+ * *BEAT* box shows position of sequencer in total number of beats
+ * *BAR_DURATION* shows duration of one bar in milliseconds
 
- * *BPM* numbox shows and changes speed of sequencer in BPM (beats per minute) 
+ * *BPM* numbox shows and allow change speed of sequencer in BPM (beats per minute) 
+ * *shortcuts enable* toggle enables keyboard shortcuts for sequencer. Shortcuts work only when (any) pd window is active.
+
+Shortcuts are:
+ * "space" for PLAY
+ * "l" for LOOP 
+ * "s" for SELECTION
+
+Shortcuts can be redefined in [pd key_shortcuts] subpatch of program
