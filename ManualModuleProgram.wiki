@@ -37,5 +37,5 @@ There are also sends which could be fed into individual program and affects its 
  * *$0-ID* (integer) : Number generated uniquely for each instance of any module. Could be used for referring to particular module. Module ID can not be changed.
  * *$0-OUTPUT_TRACK* (integer) : Number of output module outputs (audio1 or data) are sent to. Audio2 (if presented) is sent to output+1.
  * *vt_seq_stop* (bang) : Sends bang when sequenencer stop button is pressed. Next "play bang" should trigger the module to perform from beginning (STOP is not PAUSE). All modules should implement this immediate stop function... (fyi: Sequence number is set to 0 after STOP )
- * *vt_bpm* (integer) : Receives global VisualTracker BPM 
+ * *vt_bpm* (integer) : Receives global !VisualTracker BPM 
  
