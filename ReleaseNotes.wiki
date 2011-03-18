@@ -2,6 +2,32 @@
 #sidebar MainTableOfContents
 =Release notes=
 
+===*!VisualTracker 1.0 BETA 1*===
+Date of release: very soon ;-) / 
+
+Major code optimalization,connector upgrade, several usability improvements and bug fixes   
+
+New features:
+ * Connector upgrade including:
+  * Stereo output management
+  * Fit to original BPM
+ * Track mute option
+ * Inlet PLAY/STOP sequencer
+ * Master synchro output (beats)
+ * Time/beat/bar counter
+ * Mstorage abstraction used also for init values
+ * CTRL+D module duplication including all values
+ * Keyboard shortcuts for PLAY/LOOP/SELECTION controls
+  * Extrenal module launcher for separate module releases
+ * New *vt_dummy_module* introducing essential features
+ * 3 new basic modules *vt_bang*, *vt_toggle* and *vt_line*
+ * *vt_audio_track* major upgrade including:
+  * Stereo files handling
+  * Timestrech
+  * Gain control
+  * Merge2mono option 
+ * + many bug fixes and improvements
+
 ===*!VisualTracker 1 ALPHA 2*===
 Date of release: 28. 9. 2010 / 
 
