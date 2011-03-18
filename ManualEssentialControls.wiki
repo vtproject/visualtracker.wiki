@@ -3,9 +3,9 @@
 =Essential module controls & displays=
 are controls & displays which are part of !VisualTracker concept and almost all modules should use them.
 
-http://lh3.ggpht.com/_tDS-QHKpLKk/TB0rNg-jTPI/AAAAAAAAAGI/xDmmblY4AUo/fourbang.png
+https://lh6.googleusercontent.com/_tDS-QHKpLKk/TX_OEZuF0BI/AAAAAAAAAIs/KThjMtiBOe8/audio_track.png
 
-http://lh3.ggpht.com/_tDS-QHKpLKk/TB0rNTSsyNI/AAAAAAAAAGE/UjyV_mpaL_0/audio_track.png
+https://lh5.googleusercontent.com/_tDS-QHKpLKk/TX_OG54Cb3I/AAAAAAAAAJM/kVZbQmiasBQ/toggle.png
 
  * *Color* : number of color preset predefined in colortable (0-19). This control changes equally module GOP in modules window and module canvas in timeline window and links visually both entities together. When module object is created color is set randomly.
 
