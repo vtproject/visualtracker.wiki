@@ -29,7 +29,7 @@ Please note when loading composition all modules and track settings are deleted 
 
 You can also delete/clear composition and track properties by bangs in storage window.
 
-Automatic backup saves actual composition to *automatic_save.tmp* file in storage folder every 300 seconds. Backup time can be changed in ![pd data_storage] subpatch of program.  
+Automatic backup saves actual composition to *automatic_save.tmp* file in storage folder every 300 seconds. Backup time can be changed in [ pd data_storage ] subpatch of program.  
 
 ----
 Code explanation
