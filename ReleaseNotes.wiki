@@ -5,7 +5,7 @@
 ===*!VisualTracker 1.0 BETA 1*===
 Date of release: very soon ;-) / 
 
-Major code optimalization,connector upgrade, several usability improvements and bug fixes   
+Major code optimalization, connector upgrade, several usability improvements and bug fixes   
 
 New features:
  * Connector upgrade including:
