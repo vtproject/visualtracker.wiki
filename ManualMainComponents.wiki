@@ -7,11 +7,11 @@
 https://lh5.googleusercontent.com/_tDS-QHKpLKk/TYOyRi_z-FI/AAAAAAAAAKE/edCktzG3ztw/s512/help.png
 
 Main windows are:
- * [ManualTimelineWindow COMPOSITION TIMELINE window]
- * [ManualControlsWindow SEQUENCER CONTROLS window]
- * [ManualModulesWindow LOADED MODULES window]
- * [ManualLibraryWindow MODULE LIBRARY window]
- * [ManualStorageWindow COMPOSITION STORAGE window] 
+ * [ManualTimelineWindow Composition Timeline window]
+ * [ManualControlsWindow Sequencer Controls window]
+ * [ManualModulesWindow Loaded Modules window]
+ * [ManualLibraryWindow Module Library window]
+ * [ManualStorageWindow Composition Storage window] 
 
 There is also [ManualProgram Program] window with code guts inside abstraction.
 
