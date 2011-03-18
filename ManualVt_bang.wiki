@@ -15,7 +15,7 @@ https://lh5.googleusercontent.com/_tDS-QHKpLKk/TX_OET-gUZI/AAAAAAAAAIk/T952LS0fg
 
 ===Comment:===
 
-This module contains the simplest pd program which is actually just command print. As the print command is just one-shot event this module has no advanced controls. Its initial time is 0 and module canvas is just 1 pix wide.  
+This module contains the simplest pd program which is actually just bang. As the bang is just one-shot event this module has no advanced controls. Its initial time is 0 and module canvas is just 1 pix wide.  
 
 ===Code explanation:===
 
