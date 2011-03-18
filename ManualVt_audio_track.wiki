@@ -1,6 +1,6 @@
 #sidebar ManualTableOfContents
 
-=vt_audio_track_mono=
+=vt_audio_track=
 https://lh6.googleusercontent.com/_tDS-QHKpLKk/TX_OEZuF0BI/AAAAAAAAAIs/KThjMtiBOe8/audio_track.png
 
 *Plays audio sample*
