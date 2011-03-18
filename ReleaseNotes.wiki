@@ -18,7 +18,9 @@ New features:
  * Mstorage abstraction used also for init values
  * CTRL+D module duplication including all values
  * Keyboard shortcuts for PLAY/LOOP/SELECTION controls
-  * Extrenal module launcher for separate module releases
+ * Extrenal module launcher for separate module releases
+ * Automatic backup save function
+ * "Loading..." message during composition loading
  * New *vt_dummy_module* introducing essential features
  * 3 new basic modules *vt_bang*, *vt_toggle* and *vt_line*
  * *vt_audio_track* major upgrade including:
