@@ -25,9 +25,10 @@ New features:
  * 3 new basic modules *vt_bang*, *vt_toggle* and *vt_line*
  * *vt_audio_track* major upgrade including:
   * Stereo files handling
-  * Timestrech
+  * Time strech
   * Gain control
-  * Merge2mono option 
+  * Offset start of sample
+  * Merge channels option 
  * + many bug fixes and improvements
 
 ===*!VisualTracker 1 ALPHA 2*===
