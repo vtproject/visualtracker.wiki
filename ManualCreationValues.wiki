@@ -2,4 +2,4 @@
 
 =Creation values=
 
-Definition of hard values for particular type of module. Such as name of module instance set right after creation, original module event duration, initial switch values etc.  
+are set as an argument in   
