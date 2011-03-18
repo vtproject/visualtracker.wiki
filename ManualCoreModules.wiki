@@ -3,15 +3,17 @@
 
 are modules distributed together with !VisualTracker release. They are successfully tested with current version and are also included in library for quick loading.
 
-http://lh3.ggpht.com/_tDS-QHKpLKk/TBuCemdFk-I/AAAAAAAAAEs/Rk4ZbqUQ3_g/library.png
+https://lh4.googleusercontent.com/_tDS-QHKpLKk/TX_OGJJEYOI/AAAAAAAAAJA/nlS_xQJ6_uw/library.pngg
 
-In current ALPHA 1 release there are three the simplest "educational" modules which are more or less useless, but should help to understand the concept
-   * [ManualVt_print_message vt_print_message]
+In current BETA 1 release there are
+
+three the basic modules which can be for its simplicity also used for understanding module logic:
+   * [ManualVt_bang vt_bang
    * [ManualVt_toggle vt_toggle]
-   * [ManualVt_fourbang vt_fourbang]
+   * [ManualVt_line vt_line]
 
-+ one advanced module using most of !VisualTracker features
+one complex module using most of !VisualTracker features
+   * [ManualVt_audio_track vt_audio_track]
 
-   * [ManualVt_audio_track_mono vt_audio_track_mono]
-
-ps.: [ManualVt_audio_track_mono vt_audio_track_mono] was actually main purpose to build !VisualTracker, whole concept of other modules came after. So practically !VisualTracker environment was built "around" this core module...
++ one pure educational module
+   * [ManualVt_dummy_module vt_dummy_module]
