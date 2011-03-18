@@ -4,7 +4,7 @@
 
 !VisualTracker consists of several windows which can be easily displayed by clicking appropriate bang in GOP of main !VisualTracker abstraction.
 
-https://lh4.googleusercontent.com/_tDS-QHKpLKk/TX_OFeJ3dJI/AAAAAAAAAI0/rO9pGDXUxnU/s512/help.png
+https://lh5.googleusercontent.com/_tDS-QHKpLKk/TYOyRi_z-FI/AAAAAAAAAKE/edCktzG3ztw/s512/help.png
 
 Main windows are:
  * [ManualTimelineWindow Timeline window]
