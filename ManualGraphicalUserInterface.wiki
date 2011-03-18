@@ -4,7 +4,7 @@
 
 This part is Graph On Parent (GOP) section of module abstraction.
 
-http://lh4.ggpht.com/_tDS-QHKpLKk/TBxvcovtbbI/AAAAAAAAAFU/FzPlzui9_bQ/gop.png
+https://lh6.googleusercontent.com/_tDS-QHKpLKk/TX_OEZuF0BI/AAAAAAAAAIs/KThjMtiBOe8/audio_track.png
 
 It defines how is module presented in Module Window. There are some recommended controls,switches and displays such as
 
@@ -15,6 +15,7 @@ It defines how is module presented in Module Window. There are some recommended 
  * timestretch controls (fit, bars, multiplication)
  * execution
 
-(description of values is placed directly into module abstraction as comment - check for example vt_module_template.pd )
+Check vt_module_template for essentials gop controls
+
 
 GOP can include any pd graphic.  
