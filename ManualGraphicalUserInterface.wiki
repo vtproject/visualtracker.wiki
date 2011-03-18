@@ -4,7 +4,7 @@
 
 This part is Graph On Parent (GOP) section of module abstraction.
 
-https://lh5.googleusercontent.com/_tDS-QHKpLKk/TX_OG54Cb3I/AAAAAAAAAJM/kVZbQmiasBQ/toggle.png
+https://lh4.googleusercontent.com/_tDS-QHKpLKk/TX_OFjlyl0I/AAAAAAAAAI4/RCbzRXke0hc/line.png
 
 It defines how is module presented in Module Window. There are some recommended controls,switches and displays such as
 
