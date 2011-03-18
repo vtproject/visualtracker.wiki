@@ -14,10 +14,11 @@ Values which module program can transmit out (sends) are:
  * *$0-SET_POSITION* (integer > 0 ) : Moves corresponding module canvas to particular bar on timeline (horizontal move). Analogical to manual canvas moving. 
  * *$0-COLOR* (integer 0-19): Color of module background and appropriate module canvas. Color is defined by preset - see vt subpatch [pd colortable]. Module is created in light gray color by default.
  * *$0-FIT* (0/1/2 switch) : Time stretch switch. 0 : duration of module event is original, 1 : duration is calculated according to set original BPM of even; it means when global VT BPM is 100 and module original BPM is set to 150, module duration will be performed at 2/3 speed, 2 : duration is calculated according to set number of bars and multiplication in conjunction with current bar duration.  Graphical size of module canvas is recalculated according to the module event duration.
- * *$0-BARS* (integer > 0) : Defines how many bars last the module event. Active only when fit switch is on. Duration of module event is stretched to [bar time] * [numebr of bars].
- * *0$-MULTI* (integer > 0) : Defines multiplication of module event. Active only when fit switch is set to 2. Each next event starts from beginning right after another.
- * *0$-NAME* (symbol) : Name of each module instance. It appears also in module canvas. Usually typed manually or generated for example from file name. IMPORTANT: do not use spaces !
- * *0$-ORIG_DURATION* (real number/ ms) : Original duration of module event in milliseconds. Set manually or calculate for example from sample table.
+ * *$0-BARS* (integer > 0) : Defines how many bars last the module event. Active only when fit switch is on. Duration of module event is stretched to [bar time] x [numebr of bars].
+ * *$0-MULTI* (integer > 0) : Defines multiplication of module event. Active only when fit switch is set to 2. Each next event starts from beginning right after another.
+ * *$0-NAME* (symbol) : Name of each module instance. It appears also in module canvas. Usually typed manually or generated for example from file name. IMPORTANT: do not use spaces !
+ * *$0-ORIG_DURATION* (real number/ ms) : Original duration of module event in milliseconds. Set manually or calculate for example from sample table.
+ * *$0-ORIG_BPM* (real number/ ms) : Original BPM of module. For example BPM of audio loop.
  * *$0-MODULE_FILENAME* (symbol / filename) : filename of module without .pd extension. Used for module creeation during loading somposition
  * *$0-AUDIO1* (audio stream) : Address module audio output nr. 1 to the audio channel defined in vt track properties (track properties are set in timeline window) according to the module canvas vertical position.
  * *$0-AUDIO2* (audio stream) : Address module audio output nr. 2.
