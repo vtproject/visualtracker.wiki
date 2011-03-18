@@ -11,11 +11,11 @@ New features:
  * Connector upgrade including:
   * Stereo output management
   * Fit to original BPM
- * Track mute option
+ * Track MUTE
  * Inlet PLAY/STOP sequencer
  * Master synchro output (beats)
  * Time/beat/bar counter
- * Mstorage abstraction used also for init values
+ * MSTORAGE abstraction used also for init values
  * CTRL+D module duplication including all values
  * Keyboard shortcuts for PLAY/LOOP/SELECTION controls
  * Extrenal module launcher for separate module releases
