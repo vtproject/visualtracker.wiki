@@ -1,6 +1,6 @@
 #sidebar ManualTableOfContents
 
-=vt_print_message=
+=vt_bang=
 https://lh5.googleusercontent.com/_tDS-QHKpLKk/TX_OET-gUZI/AAAAAAAAAIk/T952LS0fgo4/bang.png
 
 *outputs BANG*
