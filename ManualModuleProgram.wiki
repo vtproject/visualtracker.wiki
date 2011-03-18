@@ -4,13 +4,13 @@
 
 Running of module program is actually purpose of dealing with !VisualTracker. It can be any time based program constructed within pd. It can play samples, video sequences, trigger midi signals, control external devices or whatsoever...
 
-To communicate with VisualTracker, receive global values such as BPM and PLAY/STOP state, to use Timeline etc. there are some rules and specifications module program must match. 
+To communicate with !VisualTracker, receive global values such as BPM and PLAY/STOP state, to use Timeline etc. there are some rules and specifications module program must match. 
 
-First of all in VisualTracker (respective in its Connector) there are some predefined receives which allows VisualTracker to recognise module program character and parameters and also receives program outputs (audio and data) for further output management. Values which each program should transmit out are:
+First of all in !VisualTracker (respective in its Connector) there are some predefined receives which allows VisualTracker to recognise module program character and parameters and also receives program outputs (audio and data) for further output management. Values which each program should transmit out are:
 
- * *01_color*
- * *02_fit*
- * *03_bars*
+ * *$0-COLOR* (integer 0-19): Color of module background and appropriate module canvas. Color is defined by preset - see vt subpatch [pd colortable]. Module is created in light gray color by default.
+ * *$0-FIT* (0/1/2 switch) : Time stretch switch. 0 : duration of module event is original, 1 : duration is calculated according to set number of bars and multiplication in conjunction with current bar duration. 2 : duration is calculated according to set original BPM of even; it means when global VT BPM is 100 and module original BPM is set to 150, module duration will be performed at 2/3 speed. Graphical size of module canvas is recalculated according to the module event duration.
+ * *$0-BARS* (integer > 0) : Defines how many bars last the module event. Active only when fit switch is on. Duration of module event is stretched to [bar time] * [numebr of bars].
  * *04_multi*
  * *05_symbol*
  * *06_original_duration*
