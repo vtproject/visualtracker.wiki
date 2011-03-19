@@ -4,7 +4,7 @@
 
 Just open vt_module_template.pd in !VisualTracker folder and create or copy your own pd program into. 
 
-Use predefined sands and receives.
+Use predefined [ManualModuleProgram sends and receives].
 
 Use {{{[mstorage]}}} abstraction to send and receive values to be stored within composition.  Check [ManualStorageWindow storage window] for more code explanation. 
 
