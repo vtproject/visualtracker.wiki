@@ -4,7 +4,7 @@
  * [ManualTermDefinitions Term definitions]
  * [ManualInstallation Installation & requirements]
  * [ManualHowToStart How to start]
- * [ManualMainComponents Main program]
+ * [ManualMainComponents Main components]
   * [ManualTimelineWindow Composition Timeline]
   * [ManualModulesWindow Loaded Modules window]
   * [ManualControlsWindow Sequencer Controls]
