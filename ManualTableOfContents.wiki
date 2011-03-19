@@ -6,7 +6,7 @@
  * [ManualHowToStart How to start]
  * [ManualMainComponents Main components]
   * [ManualTimelineWindow Composition Timeline]
-  * [ManualModulesWindow Loaded Modules window]
+  * [ManualModulesWindow Loaded Modules]
   * [ManualControlsWindow Sequencer Controls]
   * [ManualLibraryWindow Module Library]
   * [ManualStorageWindow Composition Storage]
