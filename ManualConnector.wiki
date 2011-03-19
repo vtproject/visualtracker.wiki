@@ -4,7 +4,7 @@
 
 Connector is abstraction called *visualtracker_connector.pd* and has to be loaded into the module abstraction with variable parameter $0 (see code explanation below). 
 
-Connector provides communication with VisualTracker program and perform operation and computing for each individual module program such as:
+Connector provides communication with !VisualTracker program and perform operation and computing for each individual module program such as:
  * Module canvas creation and management
  * Output management
  * Receiving module canvas position
