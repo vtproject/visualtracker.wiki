@@ -26,4 +26,4 @@ Shortcuts are:
  * "l" for LOOP 
  * "s" for SELECTION
 
-Shortcuts can be redefined in [pd key_shortcuts] subpatch of program
+Shortcuts can be redefined in {{{[pd key_shortcuts]}}} subpatch of program
