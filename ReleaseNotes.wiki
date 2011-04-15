@@ -32,7 +32,7 @@ New features:
  * + many bug fixes and improvements
 
 ===*!VisualTracker 1 ALPHA 2*===
-Date of release: 28. 9. 2010 / 
+Date of release: 28. 9. 2010 / [http://code.google.com/p/visualtracker/downloads/detail?name=VisualTracker_1_ALPHA_2.zip&can=1&q=#makechanges link]
 
 This release has all the core functions planned for version 1. Focus made on functionality not usability. Should be used for overall testing and debugging. 
 
