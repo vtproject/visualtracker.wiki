@@ -3,7 +3,7 @@
 =Release notes=
 
 ===*!VisualTracker 1.0 BETA 1*===
-Date of release: very soon ;-) / 
+Date of release: 24. 3. 2011 / [http://code.google.com/p/visualtracker/downloads/detail?name=VisualTracker_1_BETA_1.zip&can=2&q=#makechanges link]
 
 Major code optimalization, connector upgrade, several usability improvements and bug fixes   
 
