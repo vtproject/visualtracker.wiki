@@ -2,6 +2,21 @@
 #sidebar MainTableOfContents
 =Release notes=
 
+
+===*!VisualTracker 1 BETA 2*===
+Date of release: 10. 8. 2011 / [http://code.google.com/p/visualtracker/downloads/detail?name=VisualTracker_1_BETA_2.zip&can=2&q=#makechanges link]
+
+Minor usability improvements and bug fixes   
+
+New features:
+ * Control buttons in timeline window
+ * Timeline track output selection changed from slider to numbox
+ * Autoload composition inlet
+ * Composition name display
+ * Save / save as controls
+Bug fixes:
+ * Routing order
+
 ===*!VisualTracker 1 BETA 1*===
 Date of release: 24. 3. 2011 / [http://code.google.com/p/visualtracker/downloads/detail?name=VisualTracker_1_BETA_1.zip&can=2&q=#makechanges link]
 
