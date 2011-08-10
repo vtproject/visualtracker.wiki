@@ -3,7 +3,7 @@
 =Release notes=
 
 
-===*!VisualTracker 1 BETA 2(Weimar edition)*===
+===*!VisualTracker 1 BETA 2 (Weimar edition)*===
 Date of release: 10. 8. 2011 / [http://code.google.com/p/visualtracker/downloads/detail?name=VisualTracker_1_BETA_2.zip&can=2&q=#makechanges link]
 
 Minor usability improvements and bug fixes   
