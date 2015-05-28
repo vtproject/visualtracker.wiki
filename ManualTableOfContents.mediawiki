@@ -1,5 +1,3 @@
-#summary Table of user manual contents
-
  * [Documentation Overview]
  * [ManualTermDefinitions Term definitions]
  * [ManualInstallation Installation & requirements]
