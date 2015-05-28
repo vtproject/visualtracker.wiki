@@ -1,7 +1,0 @@
-#sidebar ManualTableOfContents
-
- * *pd* : [http://www.puredata.info pure data] software, main environment for !VisualTracker  
- * *s/r* : sends and receives, internal routing of program values
- * *GOP* : [http://en.flossmanuals.net/PureData/GraphOnParent Graph On Parrent], feature of pd
- * *BPM* : [http://en.wikipedia.org/wiki/Tempo Beats Per Minute], rhythmical time measurement
- * *bar* : [http://en.wikipedia.org/wiki/Bar_(music segment of time] (also called measure)
