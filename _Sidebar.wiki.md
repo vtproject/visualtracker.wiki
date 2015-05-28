@@ -25,6 +25,5 @@
    * [[vt_dummy_module|ManualVt_dummy_module]]
    * [[vt_module_template|ManualVt_module_template]]
   * [[How to build module|ManualHowToBuildModule]]
-  * [[Module resources|ManualModuleResources]]
  * [[Tips & tricks|ManualTipsTricks]]
  * [[Troubleshooting|ManualTroubleshooting]]
