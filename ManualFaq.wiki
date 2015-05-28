@@ -1,7 +1,0 @@
-#sidebar ManualTableOfContents
-
-=FAQ=
-
-No questions asked yet ;-)
-
-Please [Contact send] us your questions.
