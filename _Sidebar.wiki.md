@@ -28,5 +28,3 @@
   * [[Module resources|ManualModuleResources]]
  * [[Tips & tricks|ManualTipsTricks]]
  * [[Troubleshooting|ManualTroubleshooting]]
- * [[FAQ|ManualFaq]]
- * [[Links & Resources|ManualResources]]
