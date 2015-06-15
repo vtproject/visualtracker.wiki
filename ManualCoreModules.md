@@ -2,7 +2,7 @@
 
 are modules distributed together with VisualTracker release. They are successfully tested with current version and are also included in library for quick loading.
 
-[[https://lh4.googleusercontent.com/_tDS-QHKpLKk/TX_OGJJEYOI/AAAAAAAAAJA/nlS_xQJ6_uw/library.pngg]]
+[[https://lh4.googleusercontent.com/_tDS-QHKpLKk/TX_OGJJEYOI/AAAAAAAAAJA/nlS_xQJ6_uw/library.png]]
 
 In current BETA 1 release there are
 
