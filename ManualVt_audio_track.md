@@ -26,8 +26,8 @@
  * **%** : [[time stretch ratio|ManualModuleProgram]]
  
 ## Outputs
- * **Audio1** : left channel of loaded sample
- * **Audio2** : right channel of loaded sample
+ * **Audio1** : left channel of loaded sample.
+ * **Audio2** : right channel of loaded sample.
 
 ## Comment
 
